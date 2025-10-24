@@ -1,0 +1,1400 @@
+bdbec74c6e5bd72edee867077d70896c
+::res://::1761284485
+background.gd::GDScript::-1::1739777759::0::1::::<>ParallaxBackground<>::
+background.tscn::PackedScene::1098917569087290614::1754408353::0::1::::<><>::uid://bgojr7ymst2i3::::res://Assets/Environments/Tall Forest/Tall Forest Pack/Layers/back.png<>res://background.gd<>res://bg.gd<>uid://brsxc8255hf8e::::res://Assets/Environments/Tall Forest/Tall Forest Pack/Layers/far.png
+bg.gd::GDScript::-1::1739798010::0::1::::<>ParallaxLayer<>::
+easy.gd::GDScript::-1::1739813529::0::1::::<>Button<>::
+export_presets.cfg::TextFile::-1::1740309027::0::1::::<><>::
+frog.gd::GDScript::-1::1740020971::0::1::::<>CharacterBody2D<>::
+frog.tscn::PackedScene::5068156164833810712::1754408353::0::1::::<><>::res://frog.gd<>uid://dq01ddjrwn188::::res://Assets/Props Items and VFX/enemy-death 2/Sprites/enemy-death-1.png<>uid://bcfjaodlplejj::::res://Assets/Props Items and VFX/enemy-death 2/Sprites/enemy-death-2.png<>uid://bnoingqxaqesr::::res://Assets/Props Items and VFX/enemy-death 2/Sprites/enemy-death-3.png<>uid://dj7sye1ivmhcg::::res://Assets/Props Items and VFX/enemy-death 2/Sprites/enemy-death-4.png<>uid://6cloj6yrnw2u::::res://Assets/Characters/Enemies and NPC/frog/Sprites/idle/frog-idle-1.png<>uid://flt3iw4efvxu::::res://Assets/Characters/Enemies and NPC/frog/Sprites/idle/frog-idle-2.png<>uid://c4oooast2x1tw::::res://Assets/Characters/Enemies and NPC/frog/Sprites/idle/frog-idle-3.png<>uid://dagfjsvt7h4fa::::res://Assets/Characters/Enemies and NPC/frog/Sprites/idle/frog-idle-4.png<>uid://tbt47v4e6obl::::res://Assets/Characters/Enemies and NPC/frog/Sprites/jump/frog-jump-1.png<>uid://cksp5ndu0h8v1::::res://Assets/Characters/Enemies and NPC/frog/Sprites/jump/frog-jump-2.png<>uid://bnpjcni56ifmk::::res://Sound/61_Hit_03.wav
+game_over.tscn::PackedScene::4004337178635507566::1754408353::0::1::::<><>::res://label.gd<>res://restart.gd<>res://menu.gd
+icon.svg::CompressedTexture2D::7080119004284687819::1739566537::1739566546::1::::<><>::
+Instruction.tscn::PackedScene::9160511513488271063::1754408353::0::1::::<><>::res://window.gd<>uid://pwlanwe18wwk::::res://background.tscn<>uid://cd68xndwdrdaf::::res://Assets/Environments/Forest of Illusion/Forest of Illusion Pack/Layers/tiles.png<>uid://0paqv33382hg::::res://Player/Player.tscn
+label.gd::GDScript::-1::1739845312::0::1::::<>Label<>::
+main.gd::GDScript::-1::1739984437::0::1::::<>Node2D<>::
+main.tscn::PackedScene::4132816122163374999::1754408353::0::1::::<><>::res://main.gd<>res://easy.gd<>uid://pwlanwe18wwk::::res://background.tscn<>uid://cemdq6pduei4x::::res://Theme/hover.tres<>uid://dg3bomk6oodo1::::res://Theme/bg.tres
+menu.gd::GDScript::-1::1739845906::0::1::::<>Button<>::
+mobs.gd::GDScript::-1::1739986831::0::1::::<>Node<>::
+restart.gd::GDScript::-1::1739845906::0::1::::<>Button<>::
+savegame.txt::TextFile::-1::1740129543::0::1::::<><>::
+window.gd::GDScript::-1::1739846427::0::1::::<>Window<>::
+world.gd::GDScript::-1::1739986981::0::1::::<>Node2D<>::
+world.tscn::PackedScene::6972787510453908001::1754408353::0::1::::<><>::uid://cd68xndwdrdaf::::res://Assets/Environments/Forest of Illusion/Forest of Illusion Pack/Layers/tiles.png<>res://world.gd<>uid://0paqv33382hg::::res://Player/Player.tscn<>uid://pwlanwe18wwk::::res://background.tscn<>uid://cehb16b1ysgou::::res://frog.tscn<>res://mobs.gd<>uid://7yf02wyy1l44::::res://Sound/sfxgame.ogg
+::res://Assets/::1739597120
+::res://Assets/Characters/::1739597120
+::res://Assets/Characters/Enemies and NPC/::1739597120
+::res://Assets/Characters/Enemies and NPC/ant/::1739597121
+ant-sheet.png::CompressedTexture2D::7026510958097827757::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/ant/Sprites/::1739597121
+ant-1.png::CompressedTexture2D::8054109672193107137::1739597120::1739597121::1::::<><>::
+ant-2.png::CompressedTexture2D::8196584373244236192::1739597120::1739597121::1::::<><>::
+ant-3.png::CompressedTexture2D::3928814480445052753::1739597120::1739597121::1::::<><>::
+ant-4.png::CompressedTexture2D::1840275758254776177::1739597120::1739597121::1::::<><>::
+ant-5.png::CompressedTexture2D::3546703353700514781::1739597120::1739597121::1::::<><>::
+ant-6.png::CompressedTexture2D::8545817997902143462::1739597120::1739597121::1::::<><>::
+ant-7.png::CompressedTexture2D::1140636196272762964::1739597120::1739597121::1::::<><>::
+ant-8.png::CompressedTexture2D::1073128966658579976::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/bat/::1739597121
+bat-sheet.png::CompressedTexture2D::6850256040322359324::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/bat/bat-fly/::1739597121
+bat-fly1.png::CompressedTexture2D::3313876875970218267::1739597120::1739597121::1::::<><>::
+bat-fly2.png::CompressedTexture2D::7182173069555868944::1739597120::1739597121::1::::<><>::
+bat-fly3.png::CompressedTexture2D::8282513191878985604::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/bat/bat-hang/::1739597121
+bat-hang1.png::CompressedTexture2D::7338574605429216817::1739597120::1739597121::1::::<><>::
+bat-hang2.png::CompressedTexture2D::5462699847838346532::1739597120::1739597121::1::::<><>::
+bat-hang3.png::CompressedTexture2D::3528523316864705965::1739597120::1739597121::1::::<><>::
+bat-hang4.png::CompressedTexture2D::3230365463651338398::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/bear/::1739597121
+bear-sheet.png::CompressedTexture2D::5797386086422711731::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/bear/walk/::1739597121
+bear-walk1.png::CompressedTexture2D::7848543113051338703::1739597120::1739597121::1::::<><>::
+bear-walk2.png::CompressedTexture2D::5145046457344417115::1739597120::1739597121::1::::<><>::
+bear-walk3.png::CompressedTexture2D::9066008977253176652::1739597120::1739597121::1::::<><>::
+bear-walk4.png::CompressedTexture2D::874370803427457479::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Bettle/::1739597121
+spritesheet.png::CompressedTexture2D::5968026124988224992::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Bettle/Sprites/::1739597121
+bettle1.png::CompressedTexture2D::3880390820664744963::1739597120::1739597121::1::::<><>::
+bettle2.png::CompressedTexture2D::8771508738023961669::1739597120::1739597121::1::::<><>::
+bettle3.png::CompressedTexture2D::2216032980051284660::1739597120::1739597121::1::::<><>::
+bettle4.png::CompressedTexture2D::4631949209995080534::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/bunny/::1739597121
+bunny-sheet.png::CompressedTexture2D::511445149971522045::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/bunny/sprites/::1739597121
+bunny1.png::CompressedTexture2D::5950908570054647031::1739597120::1739597121::1::::<><>::
+bunny2.png::CompressedTexture2D::1648882208574178090::1739597120::1739597121::1::::<><>::
+bunny3.png::CompressedTexture2D::1766263216700170673::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Dino/::1739597120
+::res://Assets/Characters/Enemies and NPC/Dino/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/Dino/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/Dino/Sprites/Idle/::1739597121
+dino-idle1.png::CompressedTexture2D::4744389127449505130::1739597120::1739597121::1::::<><>::
+dino-idle2.png::CompressedTexture2D::5853466190873296657::1739597120::1739597121::1::::<><>::
+dino-idle3.png::CompressedTexture2D::1413256812201111417::1739597120::1739597121::1::::<><>::
+dino-idle4.png::CompressedTexture2D::8272047513411941608::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Dino/Sprites/Run/::1739597121
+dino1.png::CompressedTexture2D::6245844847315346366::1739597120::1739597121::1::::<><>::
+dino2.png::CompressedTexture2D::2616104873409192983::1739597120::1739597121::1::::<><>::
+dino3.png::CompressedTexture2D::7321860905739787121::1739597120::1739597121::1::::<><>::
+dino4.png::CompressedTexture2D::7827615608390248076::1739597120::1739597121::1::::<><>::
+dino5.png::CompressedTexture2D::7401667545401122038::1739597120::1739597121::1::::<><>::
+dino6.png::CompressedTexture2D::6164177222955280491::1739597120::1739597121::1::::<><>::
+dino7.png::CompressedTexture2D::2493809400040708086::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Dino/Spritesheets/::1739597121
+dino-idle.png::CompressedTexture2D::6429958806502730121::1739597120::1739597121::1::::<><>::
+dino.png::CompressedTexture2D::3738547670648995018::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Dog/::1739597120
+::res://Assets/Characters/Enemies and NPC/Dog/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/Dog/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/Dog/Sprites/Dog/::1739597121
+dog1.png::CompressedTexture2D::1222512659948315322::1739597120::1739597121::1::::<><>::
+dog2.png::CompressedTexture2D::6403207408079334583::1739597120::1739597121::1::::<><>::
+dog3.png::CompressedTexture2D::9053117827991105269::1739597120::1739597121::1::::<><>::
+dog4.png::CompressedTexture2D::1078868239158073903::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Dog/Sprites/Dog-idle/::1739597121
+dog-idlet1.png::CompressedTexture2D::1072733054886491703::1739597120::1739597121::1::::<><>::
+dog-idlet2.png::CompressedTexture2D::7353580599668288556::1739597120::1739597121::1::::<><>::
+dog-idlet3.png::CompressedTexture2D::999958768402472813::1739597120::1739597121::1::::<><>::
+dog-idlet4.png::CompressedTexture2D::987452468243856596::1739597120::1739597121::1::::<><>::
+dog-idlet5.png::CompressedTexture2D::1526040506687870320::1739597120::1739597121::1::::<><>::
+dog-idlet6.png::CompressedTexture2D::4025139400278132695::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Dog/Spritesheets/::1739597121
+dog-idle.png::CompressedTexture2D::5982384856193240242::1739597120::1739597121::1::::<><>::
+dog.png::CompressedTexture2D::1471570440956628620::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/eagle/::1739597120
+::res://Assets/Characters/Enemies and NPC/eagle/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/eagle/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/eagle/Sprites/attack/::1739597121
+eagle-attack-1.png::CompressedTexture2D::5680623829230462514::1739597120::1739597121::1::::<><>::
+eagle-attack-2.png::CompressedTexture2D::460463069872439550::1739597120::1739597121::1::::<><>::
+eagle-attack-3.png::CompressedTexture2D::5071976994559276220::1739597120::1739597121::1::::<><>::
+eagle-attack-4.png::CompressedTexture2D::2433285011351185753::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/eagle/Spritesheets/::1739597121
+eagle-attack.png::CompressedTexture2D::5133153677161821896::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/enemy-ghost/::1739597120
+::res://Assets/Characters/Enemies and NPC/enemy-ghost/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/enemy-ghost/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/enemy-ghost/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/enemy-ghost/Sprites/No-Particles/::1739597121
+transparent-no-particles-export1.png::CompressedTexture2D::8915730744418640198::1739597120::1739597121::1::::<><>::
+transparent-no-particles-export2.png::CompressedTexture2D::7796992831170354770::1739597120::1739597121::1::::<><>::
+transparent-no-particles-export3.png::CompressedTexture2D::1534306507880269367::1739597120::1739597121::1::::<><>::
+transparent-no-particles-export4.png::CompressedTexture2D::5772631917690593626::1739597120::1739597121::1::::<><>::
+transparent-no-particles-export5.png::CompressedTexture2D::4567178490890300432::1739597120::1739597121::1::::<><>::
+transparent-no-particles-export6.png::CompressedTexture2D::3244840314896227052::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/enemy-ghost/Sprites/Particles/::1739597121
+transparent-particles-export1.png::CompressedTexture2D::4619151279874022192::1739597120::1739597121::1::::<><>::
+transparent-particles-export2.png::CompressedTexture2D::4382305120356091083::1739597120::1739597121::1::::<><>::
+transparent-particles-export3.png::CompressedTexture2D::7494288594933994536::1739597120::1739597121::1::::<><>::
+transparent-particles-export4.png::CompressedTexture2D::4442975182136577408::1739597120::1739597121::1::::<><>::
+transparent-particles-export5.png::CompressedTexture2D::1873329632429728263::1739597120::1739597121::1::::<><>::
+transparent-particles-export6.png::CompressedTexture2D::8450355770408449371::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/enemy-ghost/Spritesheets/::1739597121
+transparent-no-particles.png::CompressedTexture2D::6549881956862665173::1739597120::1739597121::1::::<><>::
+transparent-particles.png::CompressedTexture2D::3758284967701123120::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/flying-bird/::1739597120
+::res://Assets/Characters/Enemies and NPC/flying-bird/previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/flying-bird/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/flying-bird/Sprites/::1739597121
+flying-creature-cycle-skin1.png::CompressedTexture2D::4696024378957976263::1739597120::1739597121::1::::<><>::
+flying-creature-cycle-skin2.png::CompressedTexture2D::2305849537691637751::1739597120::1739597121::1::::<><>::
+flying-creature-cycle-skin3.png::CompressedTexture2D::6531416023494367049::1739597120::1739597121::1::::<><>::
+flying-creature-cycle-skin4.png::CompressedTexture2D::553138473543958518::1739597120::1739597121::1::::<><>::
+flying-creature-cycle-skin5.png::CompressedTexture2D::3650869197857040809::1739597120::1739597121::1::::<><>::
+flying-creature-cycle-skin6.png::CompressedTexture2D::842856848850850016::1739597120::1739597121::1::::<><>::
+flying-creature-cycle-skin7.png::CompressedTexture2D::7847568609115605046::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/flying-bird/spritesheets/::1739597121
+flying-creature-cycle-skin.png::CompressedTexture2D::6185788777227399704::1739597120::1739597121::1::::<><>::
+flying-creature-cycle.png::CompressedTexture2D::7139323613918810232::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/frog/::1739597120
+::res://Assets/Characters/Enemies and NPC/frog/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/frog/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/frog/Sprites/idle/::1739597121
+frog-idle-1.png::CompressedTexture2D::2180676318035016506::1739597120::1739597121::1::::<><>::
+frog-idle-2.png::CompressedTexture2D::374856454072411902::1739597120::1739597121::1::::<><>::
+frog-idle-3.png::CompressedTexture2D::6838094189166145484::1739597120::1739597121::1::::<><>::
+frog-idle-4.png::CompressedTexture2D::7171968953480178166::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/frog/Sprites/jump/::1739597121
+frog-jump-1.png::CompressedTexture2D::1336859532274784509::1739597120::1739597121::1::::<><>::
+frog-jump-2.png::CompressedTexture2D::5512853620428641776::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/frog/Spritesheets/::1739597121
+frog-idle.png::CompressedTexture2D::5908460193056679301::1739597120::1739597121::1::::<><>::
+frog-jump.png::CompressedTexture2D::9110483402266484529::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/gator/::1739597121
+gator-sheet.png::CompressedTexture2D::3002554448271787113::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/gator/Sprites/::1739597121
+gator-1.png::CompressedTexture2D::3661942019823536992::1739597120::1739597121::1::::<><>::
+gator-2.png::CompressedTexture2D::449275710923171289::1739597120::1739597121::1::::<><>::
+gator-3.png::CompressedTexture2D::902817049195519316::1739597120::1739597121::1::::<><>::
+gator-4.png::CompressedTexture2D::967301758546154962::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/grasshopper-fall/::1739597121
+grasshopper-fall-sheet.png::CompressedTexture2D::1141632780684668009::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/grasshopper-fall/Sprites/::1739597121
+grasshopper-fall-1.png::CompressedTexture2D::3285591475592057230::1739597120::1739597121::1::::<><>::
+grasshopper-fall-2.png::CompressedTexture2D::7521466536853896294::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/grasshopper-idle/::1739597121
+grasshopper-idle-sheet.png::CompressedTexture2D::4184896676529315295::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/grasshopper-idle/Sprites/::1739597121
+grasshopper-idle-1.png::CompressedTexture2D::5376392263888355492::1739597120::1739597121::1::::<><>::
+grasshopper-idle-2.png::CompressedTexture2D::6215312629764998709::1739597120::1739597121::1::::<><>::
+grasshopper-idle-3.png::CompressedTexture2D::7403134269250099199::1739597120::1739597121::1::::<><>::
+grasshopper-idle-4.png::CompressedTexture2D::8397019740930232923::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/grasshopper-jump/::1739597121
+grasshopper-jump-sheet.png::CompressedTexture2D::1400212685766347364::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/grasshopper-jump/Sprites/::1739597121
+grasshopper-jump-1.png::CompressedTexture2D::3021641653860062073::1739597120::1739597121::1::::<><>::
+grasshopper-jump-2.png::CompressedTexture2D::4628370163236698028::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/sprites/breath/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::8739016691716878431::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::1531527270301819890::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::8711845027192570740::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::2025520113813508473::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::1942946219336543200::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::7352053865609174259::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::8475884829909723295::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/sprites/idle/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::7803779059084737290::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::2883250319469600082::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::8236244328761795206::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::2292539652311038999::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::3207231035710918606::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::4659229950508101604::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/sprites/tail/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::5040878526526321208::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::25959811436270960::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::6226075983730427021::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::5666649580026723090::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::3548210204908430334::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::8202262447987948430::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::6246020732271309109::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::7146820461501498789::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-boss-dragon/spritesheets/::1739597121
+breath.png::CompressedTexture2D::1455153996645464838::1739597120::1739597121::1::::<><>::
+idle.png::CompressedTexture2D::497936622108994508::1739597120::1739597121::1::::<><>::
+tail.png::CompressedTexture2D::2827130555492251661::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/sprites/hurt/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::586141864058423336::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7849923030876402652::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::4546932476010477072::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/sprites/idle/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::8476109167085717229::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::2475606487933343203::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::7061411686407034552::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::1831770698767033705::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/sprites/jump/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::8945319126191267300::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::5884037301962628961::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::5560644365899393748::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/sprites/run/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::6640620379183457635::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::6151438411608667294::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::2976761974008382789::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::5411743621567185566::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::5655735082886816965::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::2132759901418971948::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/sprites/tongue/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::8255875265055193412::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::759655090803626576::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::4388214653172794492::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::868939827950577920::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::6238974211557548024::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/sprites/walk/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2157085742262312383::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::1094645461551636436::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::4637288321144073847::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::618926698949479321::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::2920762328633554408::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::1121035742581071571::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-lizzard/spritesheets/::1739597121
+hurt.png::CompressedTexture2D::4118590170144750004::1739597120::1739597121::1::::<><>::
+idle.png::CompressedTexture2D::3344489804213066568::1739597120::1739597121::1::::<><>::
+jump.png::CompressedTexture2D::3932736170712154579::1739597120::1739597121::1::::<><>::
+run.png::CompressedTexture2D::7045488827884029542::1739597120::1739597121::1::::<><>::
+tongue.png::CompressedTexture2D::6912299166530102514::1739597120::1739597121::1::::<><>::
+walk.png::CompressedTexture2D::8985568214178101332::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/attack/::1739597121
+_0003_Layer-4.png::CompressedTexture2D::8706285409539911583::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/hurt/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::1024648488565454177::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7070534578314218629::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::2387527556826150902::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/idle/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::830132149625360444::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::2049560838483164650::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::632761351326125801::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::3662565451267001771::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/jump/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::141143511091899720::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::9139567209054635221::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::5560486747630931232::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::8858675001807053004::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::947373490332125186::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::6151375352443059162::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/shoot/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::7555988616578835479::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7835228033366176797::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::8333766926448187601::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::5011756182870842583::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/spit/::1739597121
+_0000_Layer-2.png::CompressedTexture2D::7708045941110181906::1739597120::1739597121::1::::<><>::
+_0001_Layer-1.png::CompressedTexture2D::8208187629245052261::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/spring/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::624831605845633583::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7885523297454064966::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::4964126022456722739::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/sprites/walk/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::556564281489207260::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::3069678823595408019::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::8443873299490463672::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::6060196200705901640::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Grotto-escape-2-snake/spritesheets/::1739597121
+attack.png::CompressedTexture2D::298511185465815378::1739597120::1739597121::1::::<><>::
+hurt.png::CompressedTexture2D::5908229866462910122::1739597120::1739597121::1::::<><>::
+idle.png::CompressedTexture2D::8249084281444220094::1739597120::1739597121::1::::<><>::
+jump.png::CompressedTexture2D::3119898566216751833::1739597120::1739597121::1::::<><>::
+shoot.png::CompressedTexture2D::4471342679870892555::1739597120::1739597121::1::::<><>::
+spit.png::CompressedTexture2D::8763318988256162810::1739597120::1739597121::1::::<><>::
+spring.png::CompressedTexture2D::4118577281948977850::1739597120::1739597121::1::::<><>::
+walk.png::CompressedTexture2D::2777695922078277336::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Opossum/::1739597121
+spritesheet.png::CompressedTexture2D::2765469916783856393::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Opossum/opossum/::1739597121
+opossum-1.png::CompressedTexture2D::6691015497203854031::1739597120::1739597121::1::::<><>::
+opossum-2.png::CompressedTexture2D::8869726055406422969::1739597120::1739597121::1::::<><>::
+opossum-3.png::CompressedTexture2D::8675512381537593404::1739597120::1739597121::1::::<><>::
+opossum-4.png::CompressedTexture2D::3911540864206208031::1739597120::1739597121::1::::<><>::
+opossum-5.png::CompressedTexture2D::5065627172460757054::1739597120::1739597121::1::::<><>::
+opossum-6.png::CompressedTexture2D::8006273354558939603::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/owl/::1739597121
+owl-sheet.png::CompressedTexture2D::3298572953777627387::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/owl/Sprites/::1739597121
+owl-1.png::CompressedTexture2D::9093689332583514481::1739597120::1739597121::1::::<><>::
+owl-2.png::CompressedTexture2D::2881494438404475319::1739597120::1739597121::1::::<><>::
+owl-3.png::CompressedTexture2D::3663134796979516947::1739597120::1739597121::1::::<><>::
+owl-4.png::CompressedTexture2D::4748618170061690636::1739597120::1739597121::1::::<><>::
+owl-5.png::CompressedTexture2D::7079925345971254308::1739597120::1739597121::1::::<><>::
+owl-6.png::CompressedTexture2D::9126490214081604350::1739597120::1739597121::1::::<><>::
+owl-7.png::CompressedTexture2D::3029671539694522827::1739597120::1739597121::1::::<><>::
+owl-8.png::CompressedTexture2D::4180093239352399957::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/pig/::1739597121
+pig-sheet.png::CompressedTexture2D::7321926224630597174::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/pig/sprites/::1739597121
+pig1.png::CompressedTexture2D::3608206016635016316::1739597120::1739597121::1::::<><>::
+pig2.png::CompressedTexture2D::6535186871207833844::1739597120::1739597121::1::::<><>::
+pig3.png::CompressedTexture2D::4509882330800586716::1739597120::1739597121::1::::<><>::
+pig4.png::CompressedTexture2D::3134528721843315692::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Slimer/::1739597120
+::res://Assets/Characters/Enemies and NPC/Slimer/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/Slimer/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/Slimer/Sprites/Slimer/::1739597121
+slimer1.png::CompressedTexture2D::4502280291318002032::1739597120::1739597121::1::::<><>::
+slimer2.png::CompressedTexture2D::9204517907112475122::1739597120::1739597121::1::::<><>::
+slimer3.png::CompressedTexture2D::2520689332092994908::1739597120::1739597121::1::::<><>::
+slimer4.png::CompressedTexture2D::4385776452889245425::1739597120::1739597121::1::::<><>::
+slimer5.png::CompressedTexture2D::580647707931027310::1739597120::1739597121::1::::<><>::
+slimer6.png::CompressedTexture2D::5109240965615595014::1739597120::1739597121::1::::<><>::
+slimer7.png::CompressedTexture2D::206613035347352278::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Slimer/Sprites/Slimer-Idle/::1739597121
+slimer-idle1.png::CompressedTexture2D::5751452227374792516::1739597120::1739597121::1::::<><>::
+slimer-idle2.png::CompressedTexture2D::5300783295763206009::1739597120::1739597121::1::::<><>::
+slimer-idle3.png::CompressedTexture2D::5728989624147962182::1739597120::1739597121::1::::<><>::
+slimer-idle4.png::CompressedTexture2D::6383992056103446549::1739597120::1739597121::1::::<><>::
+slimer-idle5.png::CompressedTexture2D::822678157899528265::1739597120::1739597121::1::::<><>::
+slimer-idle6.png::CompressedTexture2D::3703206119918846270::1739597120::1739597121::1::::<><>::
+slimer-idle7.png::CompressedTexture2D::2249914483721831::1739597120::1739597121::1::::<><>::
+slimer-idle8.png::CompressedTexture2D::3680375206276009585::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Slimer/Spritesheets/::1739597121
+slimer-idle.png::CompressedTexture2D::8777541764438058170::1739597120::1739597121::1::::<><>::
+slimer.png::CompressedTexture2D::5301054645971947489::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-dragon/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-dragon/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-dragon/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-dragon/sprites/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2850831803957535088::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7119497881082774222::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::6487071663353412956::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::7771030309352516127::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::9168927137288526540::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::3917950420016284995::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::7987496799703853155::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::390224170105767346::1739597120::1739597121::1::::<><>::
+_0008_Layer-9.png::CompressedTexture2D::6718603904589718653::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-dragon/spritesheets/::1739597121
+sunny-dragon-fly.png::CompressedTexture2D::413037111276639700::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/Sprites/jumping/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::3504528959444016580::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::3178415947869875994::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::2983467857362976505::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::5388966961701813985::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::6089800684677852289::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::1882873469919941296::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::153536686309505984::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/Sprites/taunting/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::4325379351103790255::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::3426243067369126801::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::1984969756520060882::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::1775599031722329879::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/Sprites/walking/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2460689354376968133::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::2755221603024950384::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::8710549925853720478::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::3782717197120541149::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::8914663722282210511::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::6237431476798197453::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::2995959959422276529::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::9055428244725580176::1739597120::1739597121::1::::<><>::
+_0008_Layer-9.png::CompressedTexture2D::3823028542371497529::1739597120::1739597121::1::::<><>::
+_0009_Layer-10.png::CompressedTexture2D::4000354199760668539::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-froggy/Spritesheets/::1739597121
+sunny-froggy-jump.png::CompressedTexture2D::3038289425689546139::1739597120::1739597121::1::::<><>::
+sunny-froggy-taunting.png::CompressedTexture2D::7165287619955260541::1739597120::1739597121::1::::<><>::
+sunny-froggy-walk.png::CompressedTexture2D::5833184812575371501::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/Previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/PSD/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/sprites/breath-no-gas/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2117044649165015217::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7321836471233498775::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::566201398841278632::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::785992766933017086::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/sprites/breatth-attack/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::3917056374699511823::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::4723950985607901825::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::3083343246907026689::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::8855686490843019566::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::1538684409924499139::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::555155763787119879::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::521797725859151253::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::9087635534815057973::1739597120::1739597121::1::::<><>::
+_0008_Layer-9.png::CompressedTexture2D::8572364536565275996::1739597120::1739597121::1::::<><>::
+_0009_Layer-10.png::CompressedTexture2D::755636910793074969::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/sprites/gas-alone/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::5255764396048122402::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::289877063802683084::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::7164770970507791323::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::7763074810131693488::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::5262923710328202170::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::2972556763182391317::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/sprites/jump/::1739597121
+_0000_1.png::CompressedTexture2D::2343891244495211816::1739597120::1739597121::1::::<><>::
+_0001_2.png::CompressedTexture2D::6646803622628567084::1739597120::1739597121::1::::<><>::
+_0002_3.png::CompressedTexture2D::2979875795704243987::1739597120::1739597121::1::::<><>::
+_0003_4.png::CompressedTexture2D::591036817694992687::1739597120::1739597121::1::::<><>::
+_0004_5.png::CompressedTexture2D::3786083624014553589::1739597120::1739597121::1::::<><>::
+_0005_6.png::CompressedTexture2D::3306280879847323784::1739597120::1739597121::1::::<><>::
+_0006_7.png::CompressedTexture2D::2051358900576138553::1739597120::1739597121::1::::<><>::
+_0007_8.png::CompressedTexture2D::1735226113702364992::1739597120::1739597121::1::::<><>::
+_0008_9.png::CompressedTexture2D::2983975283633895737::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/sprites/walking/::1739597121
+0__0000_Layer-1.png::CompressedTexture2D::4275037798385356737::1739597120::1739597121::1::::<><>::
+0__0001_Layer-2.png::CompressedTexture2D::6688360331725541889::1739597120::1739597121::1::::<><>::
+0__0002_Layer-3.png::CompressedTexture2D::4121015367499343368::1739597120::1739597121::1::::<><>::
+0__0003_Layer-4.png::CompressedTexture2D::1339673093713360878::1739597120::1739597121::1::::<><>::
+0__0004_Layer-5.png::CompressedTexture2D::3720692834067574005::1739597120::1739597121::1::::<><>::
+0__0005_Layer-6.png::CompressedTexture2D::99747839990641998::1739597120::1739597121::1::::<><>::
+0__0006_Layer-7.png::CompressedTexture2D::7726759501599604988::1739597120::1739597121::1::::<><>::
+0__0007_Layer-8.png::CompressedTexture2D::8627236941138784329::1739597120::1739597121::1::::<><>::
+0__0008_Layer-9.png::CompressedTexture2D::6284279332487383386::1739597120::1739597121::1::::<><>::
+0__0009_Layer-10.png::CompressedTexture2D::2718962818912322775::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/sunny-mushroom/spritesheets/::1739597121
+gas-alone.png::CompressedTexture2D::576539905393476131::1739597120::1739597121::1::::<><>::
+sunny-mushroom-breath-no-gas.png::CompressedTexture2D::2441662863062880383::1739597120::1739597121::1::::<><>::
+sunny-mushroom-breath.png::CompressedTexture2D::2785203194096607264::1739597120::1739597121::1::::<><>::
+sunny-mushroom-jump.png::CompressedTexture2D::6199378749943852348::1739597120::1739597121::1::::<><>::
+sunny-mushroom-walk.png::CompressedTexture2D::1620909532347052637::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Vulture/::1739597120
+::res://Assets/Characters/Enemies and NPC/Vulture/previews/::1739597120
+::res://Assets/Characters/Enemies and NPC/Vulture/Sprites/::1739597120
+::res://Assets/Characters/Enemies and NPC/Vulture/Sprites/Vulture/::1739597121
+vulture1.png::CompressedTexture2D::794598013352270546::1739597120::1739597121::1::::<><>::
+vulture2.png::CompressedTexture2D::5381888898133459428::1739597120::1739597121::1::::<><>::
+vulture3.png::CompressedTexture2D::6576620200155354869::1739597120::1739597121::1::::<><>::
+vulture4.png::CompressedTexture2D::1419733703706355228::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Vulture/Sprites/Vulture-Idle/::1739597121
+vulture-idle1.png::CompressedTexture2D::229595541698215435::1739597120::1739597121::1::::<><>::
+vulture-idle2.png::CompressedTexture2D::4774955253374987896::1739597120::1739597121::1::::<><>::
+vulture-idle3.png::CompressedTexture2D::6286431330407754309::1739597120::1739597121::1::::<><>::
+vulture-idle4.png::CompressedTexture2D::5940926202288129846::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Vulture/spritesheets/::1739597121
+vulture-idle.png::CompressedTexture2D::8622920047438812171::1739597120::1739597121::1::::<><>::
+vulture.png::CompressedTexture2D::1214158624676905074::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Winter Fox/::1739597121
+fox-sheet.png::CompressedTexture2D::4795350907773512110::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/Winter Fox/Sprites/::1739597121
+fox-1.png::CompressedTexture2D::268332041962022242::1739597120::1739597121::1::::<><>::
+fox-2.png::CompressedTexture2D::3780648159579034557::1739597120::1739597121::1::::<><>::
+fox-3.png::CompressedTexture2D::3999456294793560397::1739597120::1739597121::1::::<><>::
+fox-4.png::CompressedTexture2D::196547625218794268::1739597120::1739597121::1::::<><>::
+fox-5.png::CompressedTexture2D::2234158870465018799::1739597120::1739597121::1::::<><>::
+fox-6.png::CompressedTexture2D::42333668430017447::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/yeti/::1739597121
+yeti-preview.png::CompressedTexture2D::979590309007067570::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Enemies and NPC/yeti/Sprites/::1739597121
+yeti-1.png::CompressedTexture2D::5789468387860930783::1739597120::1739597121::1::::<><>::
+yeti-2.png::CompressedTexture2D::183959291508878547::1739597120::1739597121::1::::<><>::
+yeti-3.png::CompressedTexture2D::7636485106470916051::1739597120::1739597121::1::::<><>::
+yeti-4.png::CompressedTexture2D::6069065748394229193::1739597120::1739597121::1::::<><>::
+yeti-5.png::CompressedTexture2D::4359962627334401752::1739597120::1739597121::1::::<><>::
+yeti-6.png::CompressedTexture2D::8472234364086190424::1739597120::1739597121::1::::<><>::
+yeti-7.png::CompressedTexture2D::5174266286192202288::1739597120::1739597121::1::::<><>::
+yeti-8.png::CompressedTexture2D::7087737159143651139::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/::1739597120
+::res://Assets/Characters/Players/Fiery Imp/::1739597120
+::res://Assets/Characters/Players/Fiery Imp/climb/::1739597121
+climb-sheet.png::CompressedTexture2D::9062544035109328::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/climb/Sprites/::1739597121
+climb-1.png::CompressedTexture2D::4165462817038274256::1739597120::1739597121::1::::<><>::
+climb-2.png::CompressedTexture2D::3539308109700375735::1739597120::1739597121::1::::<><>::
+climb-3.png::CompressedTexture2D::5284449028823636538::1739597120::1739597121::1::::<><>::
+climb-4.png::CompressedTexture2D::2498180881914921997::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/crouch/::1739597121
+crouch-preview.png::CompressedTexture2D::5903498833462819964::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/crouch/Sprites/::1739597121
+crouch-1.png::CompressedTexture2D::7742641575439387069::1739597120::1739597121::1::::<><>::
+crouch-2.png::CompressedTexture2D::1364305429112155502::1739597120::1739597121::1::::<><>::
+crouch-3.png::CompressedTexture2D::6450584430884271727::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/crouch-shot/::1739597121
+crouch-shot-sheet.png::CompressedTexture2D::7431301595057050100::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/crouch-shot/Sprites/::1739597121
+crouch-shot-1.png::CompressedTexture2D::8365382913269171150::1739597120::1739597121::1::::<><>::
+crouch-shot-2.png::CompressedTexture2D::4528030215654492927::1739597120::1739597121::1::::<><>::
+crouch-shot-3.png::CompressedTexture2D::4938745548697726746::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/hurt/::1739597121
+hurt-sheet.png::CompressedTexture2D::7480505690152781947::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/hurt/Sprites/::1739597121
+hurt-1.png::CompressedTexture2D::8437981317810882115::1739597120::1739597121::1::::<><>::
+hurt-2.png::CompressedTexture2D::5540929163008321799::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/idle/::1739597121
+idle-preview.png::CompressedTexture2D::8441454987687983172::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/idle/Sprites/::1739597121
+idle-1.png::CompressedTexture2D::3418057864291504629::1739597120::1739597121::1::::<><>::
+idle-2.png::CompressedTexture2D::7111905411229583958::1739597120::1739597121::1::::<><>::
+idle-3.png::CompressedTexture2D::7664590248049355596::1739597120::1739597121::1::::<><>::
+idle-4.png::CompressedTexture2D::9109969183970875590::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/jump/::1739597121
+jump-preview.png::CompressedTexture2D::180361071372451918::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/jump/Sprites/::1739597121
+jump-1.png::CompressedTexture2D::4779948960553840433::1739597120::1739597121::1::::<><>::
+jump-2.png::CompressedTexture2D::6769769759652724278::1739597120::1739597121::1::::<><>::
+jump-3.png::CompressedTexture2D::4750075658655447439::1739597120::1739597121::1::::<><>::
+jump-4.png::CompressedTexture2D::2959904647138314372::1739597120::1739597121::1::::<><>::
+jump-5.png::CompressedTexture2D::8577001501215931270::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/run/::1739597121
+run-preview.png::CompressedTexture2D::8102227987448480833::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/run/Sprites/::1739597121
+run-1.png::CompressedTexture2D::6511820128831285565::1739597120::1739597121::1::::<><>::
+run-2.png::CompressedTexture2D::7620193855665483079::1739597120::1739597121::1::::<><>::
+run-3.png::CompressedTexture2D::8012237403969508851::1739597120::1739597121::1::::<><>::
+run-4.png::CompressedTexture2D::966162585786575611::1739597120::1739597121::1::::<><>::
+run-5.png::CompressedTexture2D::4833146427948556660::1739597120::1739597121::1::::<><>::
+run-6.png::CompressedTexture2D::3008496764825178010::1739597120::1739597121::1::::<><>::
+run-7.png::CompressedTexture2D::308362082904796456::1739597120::1739597121::1::::<><>::
+run-8.png::CompressedTexture2D::3663623014933364488::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/shot/::1739597121
+shot-preview.png::CompressedTexture2D::8594274608176628548::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/shot/Sprites/::1739597121
+shot-1.png::CompressedTexture2D::5962780346878260358::1739597120::1739597121::1::::<><>::
+shot-2.png::CompressedTexture2D::8788661265729569696::1739597120::1739597121::1::::<><>::
+shot-3.png::CompressedTexture2D::3391889408043323388::1739597120::1739597121::1::::<><>::
+shot-4.png::CompressedTexture2D::5000382698111568812::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/walk/::1739597121
+walk-preview.png::CompressedTexture2D::4587680420545252768::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Fiery Imp/walk/Sprites/::1739597121
+walk-1.png::CompressedTexture2D::7494004408342096542::1739597120::1739597121::1::::<><>::
+walk-2.png::CompressedTexture2D::3218072242907160749::1739597120::1739597121::1::::<><>::
+walk-3.png::CompressedTexture2D::6147806429464908250::1739597120::1739597121::1::::<><>::
+walk-4.png::CompressedTexture2D::6995979271983435461::1739597120::1739597121::1::::<><>::
+walk-5.png::CompressedTexture2D::7595001171964942929::1739597120::1739597121::1::::<><>::
+walk-6.png::CompressedTexture2D::791952894380725451::1739597120::1739597121::1::::<><>::
+walk-7.png::CompressedTexture2D::5692199736369672210::1739597120::1739597121::1::::<><>::
+walk-8.png::CompressedTexture2D::6123080181726195781::1739597120::1739597121::1::::<><>::
+walk-9.png::CompressedTexture2D::2976982880851810899::1739597120::1739597121::1::::<><>::
+walk-10.png::CompressedTexture2D::5166483014260170704::1739597120::1739597121::1::::<><>::
+walk-11.png::CompressedTexture2D::2395695598910028740::1739597120::1739597121::1::::<><>::
+walk-12.png::CompressedTexture2D::4588028006995796853::1739597120::1739597121::1::::<><>::
+walk-13.png::CompressedTexture2D::4718119013283505386::1739597120::1739597121::1::::<><>::
+walk-14.png::CompressedTexture2D::4838886518734928706::1739597120::1739597121::1::::<><>::
+walk-15.png::CompressedTexture2D::1039553420047094588::1739597120::1739597121::1::::<><>::
+walk-16.png::CompressedTexture2D::9103575561050462548::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/::1739597121
+Spritesheet.png::CompressedTexture2D::6831991672510999691::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Previews/::1739597120
+::res://Assets/Characters/Players/Foxy/Sprites/::1739597120
+::res://Assets/Characters/Players/Foxy/Sprites/climb/::1739597121
+player-climb-1.png::CompressedTexture2D::4153847673080035348::1739597120::1739597121::1::::<><>::
+player-climb-2.png::CompressedTexture2D::5259543236110381570::1739597120::1739597121::1::::<><>::
+player-climb-3.png::CompressedTexture2D::2183480051457114835::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/crouch/::1739597121
+player-crouch-1.png::CompressedTexture2D::818840887154228::1739597120::1739597121::1::::<><>::
+player-crouch-2.png::CompressedTexture2D::507766190403593760::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/Dizzy/::1739597121
+Dizzy1.png::CompressedTexture2D::8414856877139886798::1739597120::1739597121::1::::<><>::
+Dizzy2.png::CompressedTexture2D::7167475895039531320::1739597120::1739597121::1::::<><>::
+Dizzy3.png::CompressedTexture2D::3268942791850657344::1739597120::1739597121::1::::<><>::
+Dizzy4.png::CompressedTexture2D::7794472220316824223::1739597120::1739597121::1::::<><>::
+Dizzy5.png::CompressedTexture2D::3269106084959429638::1739597120::1739597121::1::::<><>::
+Dizzy6.png::CompressedTexture2D::4500164978812998515::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/hurt/::1739597121
+player-hurt-1.png::CompressedTexture2D::2994209547458736937::1739597120::1739597121::1::::<><>::
+player-hurt-2.png::CompressedTexture2D::5842210742741664964::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/Hurt2/::1739597121
+hurt-2.png::CompressedTexture2D::2926798446897702429::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/idle/::1739597121
+player-idle-1.png::CompressedTexture2D::8411356470091278707::1739597120::1739597121::1::::<><>::
+player-idle-2.png::CompressedTexture2D::6188862646500110120::1739597120::1739597121::1::::<><>::
+player-idle-3.png::CompressedTexture2D::8427473507438605624::1739597120::1739597121::1::::<><>::
+player-idle-4.png::CompressedTexture2D::8372249309076436557::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/jump/::1739597121
+player-jump-1.png::CompressedTexture2D::9087621108531969815::1739597120::1739597121::1::::<><>::
+player-jump-2.png::CompressedTexture2D::6002094619410367588::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/LookUp/::1739597121
+lookUp.png::CompressedTexture2D::5560126880159278297::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/Roll/::1739597121
+Roll1.png::CompressedTexture2D::1105976466692390880::1739597120::1739597121::1::::<><>::
+Roll2.png::CompressedTexture2D::757416719882423875::1739597120::1739597121::1::::<><>::
+Roll3.png::CompressedTexture2D::3121415180447603671::1739597120::1739597121::1::::<><>::
+Roll4.png::CompressedTexture2D::8704748841669881084::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/run/::1739597121
+player-run-1.png::CompressedTexture2D::7566519764795129431::1739597120::1739597121::1::::<><>::
+player-run-2.png::CompressedTexture2D::8215354343983348232::1739597120::1739597121::1::::<><>::
+player-run-3.png::CompressedTexture2D::6362625716975528939::1739597120::1739597121::1::::<><>::
+player-run-4.png::CompressedTexture2D::181704727356191261::1739597120::1739597121::1::::<><>::
+player-run-5.png::CompressedTexture2D::5135572696378629872::1739597120::1739597121::1::::<><>::
+player-run-6.png::CompressedTexture2D::4921319473799060360::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/Victory/::1739597121
+Victory.png::CompressedTexture2D::3101175769367393609::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Foxy/Sprites/WallGrab/::1739597121
+wall-grab1.png::CompressedTexture2D::5450190656197725566::1739597120::1739597121::1::::<><>::
+wall-grab2.png::CompressedTexture2D::1245862292489225321::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/::1739597120
+::res://Assets/Characters/Players/Squirrel/crouch/::1739597121
+spritesheet.png::CompressedTexture2D::4819378375067896721::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/crouch/Frames/::1739597121
+player-crouch-1.png::CompressedTexture2D::3729644154444575811::1739597120::1739597121::1::::<><>::
+player-crouch-2.png::CompressedTexture2D::4074308616544233638::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/hurt/::1739597121
+spritesheet.png::CompressedTexture2D::4134988969833126173::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/hurt/Frames/::1739597121
+player-hurt-1.png::CompressedTexture2D::6796310774715859176::1739597120::1739597121::1::::<><>::
+player-hurt-2.png::CompressedTexture2D::4057159931408818460::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/idle/::1739597121
+spritesheet.png::CompressedTexture2D::5263835593892684750::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/idle/Sprites/::1739597121
+player-idle-1.png::CompressedTexture2D::2104592574890598064::1739597120::1739597121::1::::<><>::
+player-idle-2.png::CompressedTexture2D::6123792494884957128::1739597120::1739597121::1::::<><>::
+player-idle-3.png::CompressedTexture2D::2741736854371764050::1739597120::1739597121::1::::<><>::
+player-idle-4.png::CompressedTexture2D::154147325251497732::1739597120::1739597121::1::::<><>::
+player-idle-5.png::CompressedTexture2D::4209794046997308848::1739597120::1739597121::1::::<><>::
+player-idle-6.png::CompressedTexture2D::869918977195720396::1739597120::1739597121::1::::<><>::
+player-idle-7.png::CompressedTexture2D::3213047597090120478::1739597120::1739597121::1::::<><>::
+player-idle-8.png::CompressedTexture2D::2014717055861122596::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/jump/::1739597121
+spritesheet.png::CompressedTexture2D::7894265153079258820::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/jump/Sprites/::1739597121
+player-jump-1.png::CompressedTexture2D::8339728076231051046::1739597120::1739597121::1::::<><>::
+player-jump-2.png::CompressedTexture2D::1289195342718943697::1739597120::1739597121::1::::<><>::
+player-jump-3.png::CompressedTexture2D::3921132676653597753::1739597120::1739597121::1::::<><>::
+player-jump-4.png::CompressedTexture2D::3338742411298329088::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/run/::1739597121
+spritesheets.png::CompressedTexture2D::7977750512543533958::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/Squirrel/run/Sprites/::1739597121
+player-run-1.png::CompressedTexture2D::955875282366451673::1739597120::1739597121::1::::<><>::
+player-run-2.png::CompressedTexture2D::7547136261946667872::1739597120::1739597121::1::::<><>::
+player-run-3.png::CompressedTexture2D::8414649452577234711::1739597120::1739597121::1::::<><>::
+player-run-4.png::CompressedTexture2D::6607739617264091458::1739597120::1739597121::1::::<><>::
+player-run-5.png::CompressedTexture2D::6123500069151025733::1739597120::1739597121::1::::<><>::
+player-run-6.png::CompressedTexture2D::5942305562846253440::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/sunny-bunny/::1739597120
+::res://Assets/Characters/Players/sunny-bunny/Previews/::1739597120
+::res://Assets/Characters/Players/sunny-bunny/PSD/::1739597120
+::res://Assets/Characters/Players/sunny-bunny/Sprites/::1739597120
+::res://Assets/Characters/Players/sunny-bunny/Sprites/idle/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::6698220009003034404::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::3233439458706048694::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::5857305435266760452::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::2238279973529837034::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/sunny-bunny/Sprites/jump/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::6555818670792801758::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::4189973183220735774::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::8701434193363794474::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::4353492959202553683::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::280021387338105658::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/sunny-bunny/Sprites/run/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::4371380514732150844::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::773857469835941506::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::1530302968776183760::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::4636976735860211263::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::420052217408801906::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::2934663966542836673::1739597120::1739597121::1::::<><>::
+::res://Assets/Characters/Players/sunny-bunny/Spritesheets/::1739597121
+sunny-bunny-idle.png::CompressedTexture2D::2951603013929404993::1739597120::1739597121::1::::<><>::
+sunny-bunny-jump.png::CompressedTexture2D::5196747777456116160::1739597120::1739597121::1::::<><>::
+sunny-bunny-run.png::CompressedTexture2D::564186438980916109::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/::1739597120
+::res://Assets/Environments/Colorful Environment/::1739597121
+Preview.png::CompressedTexture2D::7804722789111770489::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Colorful Environment/PNG/::1739597120
+::res://Assets/Environments/Colorful Environment/PNG/layers/::1739597121
+back-vegetation.png::CompressedTexture2D::7615919919040527762::1739597120::1739597121::1::::<><>::
+background-sky.png::CompressedTexture2D::9042636980016059329::1739597120::1739597121::1::::<><>::
+cloud.png::CompressedTexture2D::731652185288978060::1739597120::1739597121::1::::<><>::
+tile-set.png::CompressedTexture2D::6406196609136697188::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Colorful Environment/PSD/::1739597120
+::res://Assets/Environments/Day-Platformer/::1739597121
+Preview.png::CompressedTexture2D::3866273410578410493::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Day-Platformer/PNG/::1739597121
+clouds.png::CompressedTexture2D::2816064778904666618::1739597120::1739597121::1::::<><>::
+sky.png::CompressedTexture2D::2106487513276331217::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::957757540483833367::1739597120::1739597121::1::::<><>::
+trees.png::CompressedTexture2D::2150468824751640972::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Day-Platformer/PSD/::1739597120
+::res://Assets/Environments/Forest/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/::1739597121
+eagle-sheet.png::CompressedTexture2D::1813052303906725755::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/Previews/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/Sprites/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/Sprites/dive attack/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/Sprites/dive attack/sprites/::1739597121
+attack1.png::CompressedTexture2D::30237533309212908::1739597120::1739597121::1::::<><>::
+attack2.png::CompressedTexture2D::1583862569610882791::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/Sprites/fly/::1739597121
+fly1.png::CompressedTexture2D::3269308906238348170::1739597120::1739597121::1::::<><>::
+fly2.png::CompressedTexture2D::1269999197251154021::1739597120::1739597121::1::::<><>::
+fly3.png::CompressedTexture2D::9024887721086865018::1739597120::1739597121::1::::<><>::
+fly4.png::CompressedTexture2D::4829825922264117168::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/Sprites/hurt/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/eagle/Sprites/hurt/sprites/::1739597121
+hurt1.png::CompressedTexture2D::481436057219790009::1739597120::1739597121::1::::<><>::
+hurt2.png::CompressedTexture2D::1902899775741335344::1739597120::1739597121::1::::<><>::
+hurt3.png::CompressedTexture2D::5737741823533466354::1739597120::1739597121::1::::<><>::
+hurt4.png::CompressedTexture2D::5141880567955086784::1739597120::1739597121::1::::<><>::
+hurt5.png::CompressedTexture2D::7607300238927197388::1739597120::1739597121::1::::<><>::
+hurt6.png::CompressedTexture2D::4175501041438435363::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/mushroom-spring/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/mushroom-spring/big version/::1739597121
+mushroom-sheet.png::CompressedTexture2D::5370872527447618300::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/mushroom-spring/big version/sprites/::1739597121
+mushroom1.png::CompressedTexture2D::7430176645207074874::1739597120::1739597121::1::::<><>::
+mushroom2.png::CompressedTexture2D::5040151271086926414::1739597120::1739597121::1::::<><>::
+mushroom3.png::CompressedTexture2D::998768255692136061::1739597120::1739597121::1::::<><>::
+mushroom4.png::CompressedTexture2D::7460613369556796574::1739597120::1739597121::1::::<><>::
+mushroom5.png::CompressedTexture2D::8088317872346855213::1739597120::1739597121::1::::<><>::
+mushroom6.png::CompressedTexture2D::668743034888318675::1739597120::1739597121::1::::<><>::
+mushroom7.png::CompressedTexture2D::273689268224372636::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/mushroom-spring/small version/::1739597121
+mushroom-small-sheet.png::CompressedTexture2D::7820895719416338977::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/mushroom-spring/small version/sprites/::1739597121
+mushroom1.png::CompressedTexture2D::4663685773451587000::1739597120::1739597121::1::::<><>::
+mushroom2.png::CompressedTexture2D::268923762858689165::1739597120::1739597121::1::::<><>::
+mushroom3.png::CompressedTexture2D::2104389109756928015::1739597120::1739597121::1::::<><>::
+mushroom4.png::CompressedTexture2D::4796202509694083972::1739597120::1739597121::1::::<><>::
+mushroom5.png::CompressedTexture2D::8925194961919951704::1739597120::1739597121::1::::<><>::
+mushroom6.png::CompressedTexture2D::7639399804209866606::1739597120::1739597121::1::::<><>::
+mushroom7.png::CompressedTexture2D::7109542510084741063::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/ase/::1739597121
+piranha-plant.png::CompressedTexture2D::2012480053400127615::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/ball/::1739597121
+ball-sheet.png::CompressedTexture2D::7444633989556577224::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/ball/ball sprites/::1739597121
+ball1.png::CompressedTexture2D::8949896826713555379::1739597120::1739597121::1::::<><>::
+ball2.png::CompressedTexture2D::5865929414119501802::1739597120::1739597121::1::::<><>::
+ball3.png::CompressedTexture2D::5725094851035003375::1739597120::1739597121::1::::<><>::
+ball4.png::CompressedTexture2D::6202464584278773209::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/hurt/::1739597121
+piranha-plant-hurt-sheet.png::CompressedTexture2D::6754448261298210537::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/hurt/sprites/::1739597121
+piranha-plant-hurt1.png::CompressedTexture2D::4495773840514770947::1739597120::1739597121::1::::<><>::
+piranha-plant-hurt2.png::CompressedTexture2D::8617296533868023573::1739597120::1739597121::1::::<><>::
+piranha-plant-hurt3.png::CompressedTexture2D::5313539884491658402::1739597120::1739597121::1::::<><>::
+piranha-plant-hurt4.png::CompressedTexture2D::8296895471390909728::1739597120::1739597121::1::::<><>::
+piranha-plant-hurt5.png::CompressedTexture2D::4038449537533292222::1739597120::1739597121::1::::<><>::
+piranha-plant-hurt6.png::CompressedTexture2D::6645820460712708927::1739597120::1739597121::1::::<><>::
+piranha-plant-hurt7.png::CompressedTexture2D::3605986047299800370::1739597120::1739597121::1::::<><>::
+piranha-plant-hurt8.png::CompressedTexture2D::2566124861584128471::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/idle/::1739597121
+idle.png::CompressedTexture2D::4587549290059684546::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/idle/sprites/::1739597121
+idle-export1.png::CompressedTexture2D::4160099894738003466::1739597120::1739597121::1::::<><>::
+idle-export2.png::CompressedTexture2D::8691745581354038470::1739597120::1739597121::1::::<><>::
+idle-export3.png::CompressedTexture2D::622291016555249624::1739597120::1739597121::1::::<><>::
+idle-export4.png::CompressedTexture2D::3186821188718908200::1739597120::1739597121::1::::<><>::
+idle-export5.png::CompressedTexture2D::5378348908987525742::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/shoot/::1739597121
+piranha-plant-shoot-sheet.png::CompressedTexture2D::4829884404963385156::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/piranha/shoot/sprites/::1739597121
+piranha-plant-shoot1.png::CompressedTexture2D::2812412823663141976::1739597120::1739597121::1::::<><>::
+piranha-plant-shoot2.png::CompressedTexture2D::6638202984439779438::1739597120::1739597121::1::::<><>::
+piranha-plant-shoot3.png::CompressedTexture2D::9072200173780262391::1739597120::1739597121::1::::<><>::
+piranha-plant-shoot4.png::CompressedTexture2D::277034641991302470::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/Slug/::1739597121
+slug.png::CompressedTexture2D::4061710803291255153::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/Slug/hurt/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/Slug/hurt/sprites/::1739597121
+hurt1.png::CompressedTexture2D::3372856722116398722::1739597120::1739597121::1::::<><>::
+hurt2.png::CompressedTexture2D::5672145341401011452::1739597120::1739597121::1::::<><>::
+hurt3.png::CompressedTexture2D::4448731206159342151::1739597120::1739597121::1::::<><>::
+hurt4.png::CompressedTexture2D::5417398723473637204::1739597120::1739597121::1::::<><>::
+hurt5.png::CompressedTexture2D::7558221595531214912::1739597120::1739597121::1::::<><>::
+hurt6.png::CompressedTexture2D::3700500291286242936::1739597120::1739597121::1::::<><>::
+hurt7.png::CompressedTexture2D::2260789205444060094::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/Slug/Poo Goo/::1739597120
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/Slug/Poo Goo/sprites/::1739597121
+poo-goo1.png::CompressedTexture2D::3454308801277884244::1739597120::1739597121::1::::<><>::
+poo-goo2.png::CompressedTexture2D::5347472142270953788::1739597120::1739597121::1::::<><>::
+poo-goo3.png::CompressedTexture2D::6876142518519838544::1739597120::1739597121::1::::<><>::
+poo-goo4.png::CompressedTexture2D::8661425820949646473::1739597120::1739597121::1::::<><>::
+poo-goo5.png::CompressedTexture2D::5353423547184930517::1739597120::1739597121::1::::<><>::
+poo-goo6.png::CompressedTexture2D::763180863096423325::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/Slug/stunt/::1739597121
+stunt-sheet.png::CompressedTexture2D::9033250221976255759::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Enemies Add On Pack/Slug/stunt/sprites/::1739597121
+stunt1-sheet.png::CompressedTexture2D::7868079657146026994::1739597120::1739597121::1::::<><>::
+stunt1.png::CompressedTexture2D::7049284503953447229::1739597120::1739597121::1::::<><>::
+stunt2.png::CompressedTexture2D::3093284645783191794::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Expansion Pack/::1739597121
+Preview.png::CompressedTexture2D::8319512248050943861::1739597120::1739597121::1::::<><>::
+Props-sheet.png::CompressedTexture2D::2221770373878248411::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Expansion Pack/Aseprite/::1739597120
+::res://Assets/Environments/Forest/Forest Expansion Pack/Sprites/::1739597121
+bridge.png::CompressedTexture2D::6017068094122397745::1739597120::1739597121::1::::<><>::
+log.png::CompressedTexture2D::7666574795936722288::1739597120::1739597121::1::::<><>::
+rock.png::CompressedTexture2D::6839814251011448165::1739597120::1739597121::1::::<><>::
+shroom_house.png::CompressedTexture2D::4220917966709033489::1739597120::1739597121::1::::<><>::
+stomp.png::CompressedTexture2D::4622244391799715090::1739597120::1739597121::1::::<><>::
+tower.png::CompressedTexture2D::3068451088388263847::1739597120::1739597121::1::::<><>::
+tree.png::CompressedTexture2D::1812886910098477710::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/::1739597121
+Preview.png::CompressedTexture2D::7396879029339811285::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PNG/environment/::1739597121
+environment-preview.png::CompressedTexture2D::8387500604126645758::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::1424107590600318776::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/environment/Background Layers/::1739597121
+background.png::CompressedTexture2D::1126426841325651743::1739597120::1739597121::1::::<><>::
+middleground.png::CompressedTexture2D::8693453846935279694::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/environment/props/::1739597121
+props-sheet.png::CompressedTexture2D::3724445954198893919::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/environment/props/sprites/::1739597121
+house.png::CompressedTexture2D::6586216299764291044::1739597120::1739597121::1::::<><>::
+mushroom-brown.png::CompressedTexture2D::4061252709030024309::1739597120::1739597121::1::::<><>::
+mushroom-red.png::CompressedTexture2D::1590850610352997759::1739597120::1739597121::1::::<><>::
+plant.png::CompressedTexture2D::5426709512001977522::1739597120::1739597121::1::::<><>::
+rock.png::CompressedTexture2D::8795229526856869258::1739597120::1739597121::1::::<><>::
+tree.png::CompressedTexture2D::4568533162699454979::1739597120::1739597121::1::::<><>::
+vine.png::CompressedTexture2D::5184209578407782806::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/enemies/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/enemies/bee/::1739597121
+bee-1.png::CompressedTexture2D::3648582169694632513::1739597120::1739597121::1::::<><>::
+bee-2.png::CompressedTexture2D::8735700979430949226::1739597120::1739597121::1::::<><>::
+bee-3.png::CompressedTexture2D::9078505055752151226::1739597120::1739597121::1::::<><>::
+bee-4.png::CompressedTexture2D::5248848464838285229::1739597120::1739597121::1::::<><>::
+bee-5.png::CompressedTexture2D::8475216042826904472::1739597120::1739597121::1::::<><>::
+bee-6.png::CompressedTexture2D::9036345145447473590::1739597120::1739597121::1::::<><>::
+bee-7.png::CompressedTexture2D::1965596456340342299::1739597120::1739597121::1::::<><>::
+bee-8.png::CompressedTexture2D::4368632731978036957::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/enemies/piranha-plant/::1739597121
+piranha-plant-1.png::CompressedTexture2D::7925478894775968532::1739597120::1739597121::1::::<><>::
+piranha-plant-2.png::CompressedTexture2D::581509781869089106::1739597120::1739597121::1::::<><>::
+piranha-plant-3.png::CompressedTexture2D::4070029380972989765::1739597120::1739597121::1::::<><>::
+piranha-plant-4.png::CompressedTexture2D::4534106243273200648::1739597120::1739597121::1::::<><>::
+piranha-plant-5.png::CompressedTexture2D::290959679999587233::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/enemies/piranha-plant-attack/::1739597121
+piranha-plant-attack-1.png::CompressedTexture2D::2212419160595419305::1739597120::1739597121::1::::<><>::
+piranha-plant-attack-2.png::CompressedTexture2D::1654319367741044836::1739597120::1739597121::1::::<><>::
+piranha-plant-attack-3.png::CompressedTexture2D::7606865232562043808::1739597120::1739597121::1::::<><>::
+piranha-plant-attack-4.png::CompressedTexture2D::9209922680210519609::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/enemies/slug/::1739597121
+slug-1.png::CompressedTexture2D::9023207730995390411::1739597120::1739597121::1::::<><>::
+slug-2.png::CompressedTexture2D::291562240958629858::1739597120::1739597121::1::::<><>::
+slug-3.png::CompressedTexture2D::5338130106875776412::1739597120::1739597121::1::::<><>::
+slug-4.png::CompressedTexture2D::8001817443892497543::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/carrot/::1739597121
+carrot-1.png::CompressedTexture2D::4477770425809713667::1739597120::1739597121::1::::<><>::
+carrot-2.png::CompressedTexture2D::7746056607472098380::1739597120::1739597121::1::::<><>::
+carrot-3.png::CompressedTexture2D::2561925499600402315::1739597120::1739597121::1::::<><>::
+carrot-4.png::CompressedTexture2D::5451447247707978228::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/chest/::1739597121
+chest-1.png::CompressedTexture2D::395492011532609517::1739597120::1739597121::1::::<><>::
+chest-2.png::CompressedTexture2D::4994608575215127340::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/enemy-death/::1739597121
+enemy-death-1.png::CompressedTexture2D::2949583150210934564::1739597120::1739597121::1::::<><>::
+enemy-death-2.png::CompressedTexture2D::1410003485598876368::1739597120::1739597121::1::::<><>::
+enemy-death-3.png::CompressedTexture2D::8192970265397365301::1739597120::1739597121::1::::<><>::
+enemy-death-4.png::CompressedTexture2D::4964527173256896943::1739597120::1739597121::1::::<><>::
+enemy-death-5.png::CompressedTexture2D::972354428880860388::1739597120::1739597121::1::::<><>::
+enemy-death-6.png::CompressedTexture2D::3049165530135753360::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/hud/::1739597121
+hud-1.png::CompressedTexture2D::5060620045355434458::1739597120::1739597121::1::::<><>::
+hud-2.png::CompressedTexture2D::4447630851333376386::1739597120::1739597121::1::::<><>::
+hud-3.png::CompressedTexture2D::5084190894156802948::1739597120::1739597121::1::::<><>::
+hud-4.png::CompressedTexture2D::1471471969102726277::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/misc/star/::1739597121
+star-1.png::CompressedTexture2D::1680017840227760337::1739597120::1739597121::1::::<><>::
+star-2.png::CompressedTexture2D::3256200004622017077::1739597120::1739597121::1::::<><>::
+star-3.png::CompressedTexture2D::7704191619342924387::1739597120::1739597121::1::::<><>::
+star-4.png::CompressedTexture2D::7150426713513200488::1739597120::1739597121::1::::<><>::
+star-5.png::CompressedTexture2D::4939103126530786107::1739597120::1739597121::1::::<><>::
+star-6.png::CompressedTexture2D::5063275385051733778::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-climb/::1739597121
+player-climb-1.png::CompressedTexture2D::4433619819539712765::1739597120::1739597121::1::::<><>::
+player-climb-2.png::CompressedTexture2D::4410332463730657484::1739597120::1739597121::1::::<><>::
+player-climb-3.png::CompressedTexture2D::7752126565999116554::1739597120::1739597121::1::::<><>::
+player-climb-4.png::CompressedTexture2D::1951240602738434438::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-duck/::1739597121
+player-duck-1.png::CompressedTexture2D::2152147526058958433::1739597120::1739597121::1::::<><>::
+player-duck-2.png::CompressedTexture2D::5326933194232755591::1739597120::1739597121::1::::<><>::
+player-duck-3.png::CompressedTexture2D::7467014775016123135::1739597120::1739597121::1::::<><>::
+player-duck-4.png::CompressedTexture2D::4110268315976905619::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-fall/::1739597121
+player-fall-1.png::CompressedTexture2D::8652848311582904023::1739597120::1739597121::1::::<><>::
+player-fall-2.png::CompressedTexture2D::6803501825106897723::1739597120::1739597121::1::::<><>::
+player-fall-3.png::CompressedTexture2D::8755217499946403853::1739597120::1739597121::1::::<><>::
+player-fall-4.png::CompressedTexture2D::997724970667682310::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-hurt/::1739597121
+player-hurt-1.png::CompressedTexture2D::8131599369572261970::1739597120::1739597121::1::::<><>::
+player-hurt-2.png::CompressedTexture2D::7007684701350132443::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-idle/::1739597121
+player-idle-1.png::CompressedTexture2D::926029977087006406::1739597120::1739597121::1::::<><>::
+player-idle-2.png::CompressedTexture2D::6837380887145636637::1739597120::1739597121::1::::<><>::
+player-idle-3.png::CompressedTexture2D::1043642322764784678::1739597120::1739597121::1::::<><>::
+player-idle-4.png::CompressedTexture2D::239712635702095951::1739597120::1739597121::1::::<><>::
+player-idle-5.png::CompressedTexture2D::206303481344440802::1739597120::1739597121::1::::<><>::
+player-idle-6.png::CompressedTexture2D::7339871616528500899::1739597120::1739597121::1::::<><>::
+player-idle-7.png::CompressedTexture2D::6014573695330752648::1739597120::1739597121::1::::<><>::
+player-idle-8.png::CompressedTexture2D::2273368740268418806::1739597120::1739597121::1::::<><>::
+player-idle-9.png::CompressedTexture2D::8011241312858109900::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-jump/::1739597121
+player-jump-1.png::CompressedTexture2D::3800388454181032261::1739597120::1739597121::1::::<><>::
+player-jump-2.png::CompressedTexture2D::4870767086406209182::1739597120::1739597121::1::::<><>::
+player-jump-3.png::CompressedTexture2D::872401002366664031::1739597120::1739597121::1::::<><>::
+player-jump-4.png::CompressedTexture2D::5717798985158447708::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/sprites/player/player-skip/::1739597121
+player-skip-1.png::CompressedTexture2D::8864454094361994830::1739597120::1739597121::1::::<><>::
+player-skip-2.png::CompressedTexture2D::656054437180610173::1739597120::1739597121::1::::<><>::
+player-skip-3.png::CompressedTexture2D::5177133721762005734::1739597120::1739597121::1::::<><>::
+player-skip-4.png::CompressedTexture2D::7392095121750456319::1739597120::1739597121::1::::<><>::
+player-skip-5.png::CompressedTexture2D::5758274679317603907::1739597120::1739597121::1::::<><>::
+player-skip-6.png::CompressedTexture2D::8080786973478934755::1739597120::1739597121::1::::<><>::
+player-skip-7.png::CompressedTexture2D::2297849069605121370::1739597120::1739597121::1::::<><>::
+player-skip-8.png::CompressedTexture2D::7735785534147418977::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/spritesheets/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PNG/spritesheets/enemies/::1739597121
+bee.png::CompressedTexture2D::4983518956297873185::1739597120::1739597121::1::::<><>::
+piranha-plant-attack.png::CompressedTexture2D::342966008679914668::1739597120::1739597121::1::::<><>::
+piranha-plant.png::CompressedTexture2D::8005196019580139539::1739597120::1739597121::1::::<><>::
+slug.png::CompressedTexture2D::9183707659872679627::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/spritesheets/misc/::1739597121
+carrot.png::CompressedTexture2D::2992554076022600184::1739597120::1739597121::1::::<><>::
+chest.png::CompressedTexture2D::5542581510443170477::1739597120::1739597121::1::::<><>::
+enemy-death.png::CompressedTexture2D::3331617490462173943::1739597120::1739597121::1::::<><>::
+hud.png::CompressedTexture2D::1269054749791755922::1739597120::1739597121::1::::<><>::
+star.png::CompressedTexture2D::50564006092810246::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PNG/spritesheets/player/::1739597121
+climb.png::CompressedTexture2D::7340717729360982576::1739597120::1739597121::1::::<><>::
+duck.png::CompressedTexture2D::5997861351100691498::1739597120::1739597121::1::::<><>::
+fall.png::CompressedTexture2D::6858256798209407925::1739597120::1739597121::1::::<><>::
+hurt.png::CompressedTexture2D::4766387543459800142::1739597120::1739597121::1::::<><>::
+idle.png::CompressedTexture2D::3527024576166201518::1739597120::1739597121::1::::<><>::
+jump.png::CompressedTexture2D::4709164886056886796::1739597120::1739597121::1::::<><>::
+skip.png::CompressedTexture2D::8199584114545898103::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest/Forest Pack/PREVIEW/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PREVIEW/enemies/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PREVIEW/misc/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PREVIEW/player/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PSD/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PSD/enemies/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PSD/Environment/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PSD/misc/::1739597120
+::res://Assets/Environments/Forest/Forest Pack/PSD/player/::1739597120
+::res://Assets/Environments/Forest of Illusion/::1739597120
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Expansion Pack/::1739597120
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Expansion Pack/Aseprite/::1739597120
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Expansion Pack/Layers/::1739597121
+back.png::CompressedTexture2D::6710851700675471538::1739597120::1739597121::1::::<><>::
+front.png::CompressedTexture2D::1419030860449298924::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::2686351831489373372::1739597120::1739597121::1::::<><>::
+tiles.png::CompressedTexture2D::6125856380257815036::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Expansion Pack/Previews/::1739597121
+Illusion-forest-a.png::CompressedTexture2D::8955499591284098751::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Pack/::1739597120
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Pack/Aseprite/::1739597120
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Pack/Layers/::1739597121
+back.png::CompressedTexture2D::6656369079464998450::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::4125993742900733062::1739597120::1739597121::1::::<><>::
+tiles.png::CompressedTexture2D::5049449031139483337::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest of Illusion/Forest of Illusion Pack/Previews/::1739597121
+Preview.png::CompressedTexture2D::7650749087735654311::1739597120::1739597121::1::::<><>::
+Previewx3.png::CompressedTexture2D::1016165217235261799::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest Road/::1739597120
+::res://Assets/Environments/Forest Road/PNG/::1739597121
+back.png::CompressedTexture2D::8970145142242926503::1739597120::1739597121::1::::<><>::
+forest-road-preview.png::CompressedTexture2D::2469782886788897263::1739597120::1739597121::1::::<><>::
+front.png::CompressedTexture2D::3857871159739938834::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::1178984031089618526::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Forest Road/PSD/::1739597120
+::res://Assets/Environments/Fort of Illusion/::1739597120
+::res://Assets/Environments/Fort of Illusion/Fort of Illusion Files/::1739597120
+::res://Assets/Environments/Fort of Illusion/Fort of Illusion Files/Layers/::1739597121
+all-props.png::CompressedTexture2D::5171264308352069899::1739597120::1739597121::1::::<><>::
+back.png::CompressedTexture2D::2255257516260206673::1739597120::1739597121::1::::<><>::
+front.png::CompressedTexture2D::6393979431212309012::1739597120::1739597121::1::::<><>::
+mountains.png::CompressedTexture2D::5358231064725791327::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::5810762153104675820::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Fort of Illusion/Fort of Illusion Files/Layers/Props/::1739597121
+banner.png::CompressedTexture2D::4192490468728228272::1739597120::1739597121::1::::<><>::
+closed-door.png::CompressedTexture2D::5097466489983578070::1739597120::1739597121::1::::<><>::
+door.png::CompressedTexture2D::5263483473272823435::1739597120::1739597121::1::::<><>::
+flag.png::CompressedTexture2D::8774722915952870007::1739597120::1739597121::1::::<><>::
+window.png::CompressedTexture2D::8518796577125758433::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Fort of Illusion/Fort of Illusion Files/Previews/::1739597121
+Fort-of-Illusion.png::CompressedTexture2D::6306503178861895478::1739597120::1739597121::1::::<><>::
+Fort-of-Illusionx3.png::CompressedTexture2D::4750946485141828032::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Jungle/::1739597121
+preview.png::CompressedTexture2D::4991536347043385398::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Jungle/Aseprite/::1739597120
+::res://Assets/Environments/Jungle/Layers/::1739597121
+back.png::CompressedTexture2D::8480883644785495512::1739597120::1739597121::1::::<><>::
+middle-a.png::CompressedTexture2D::8181789438218244136::1739597120::1739597121::1::::<><>::
+middle-b.png::CompressedTexture2D::7458998657705036806::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::4437153842485874223::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::6037611761847537696::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Lava Place/::1739597121
+Preview.png::CompressedTexture2D::4925011880967091172::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Lava Place/PNG/::1739597121
+background.png::CompressedTexture2D::5909321296894134265::1739597120::1739597121::1::::<><>::
+lava-tile.png::CompressedTexture2D::3581142125270223903::1739597120::1739597121::1::::<><>::
+middle-rocks.png::CompressedTexture2D::8152318398332380499::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Lava Place/PSD/::1739597120
+::res://Assets/Environments/Magical Road/::1739597120
+::res://Assets/Environments/Magical Road/aseprite/::1739597120
+::res://Assets/Environments/Magical Road/Layers/::1739597121
+back.png::CompressedTexture2D::6173025946153355203::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::2876849356889878073::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::3814065995715076375::1739597120::1739597121::1::::<><>::
+tree.png::CompressedTexture2D::3608321768691388075::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Magical Road/Previews/::1739597121
+env-preview-big.png::CompressedTexture2D::7975554611468606113::1739597120::1739597121::1::::<><>::
+env-preview.png::CompressedTexture2D::6949727779196614995::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Mist Forest/::1739597120
+::res://Assets/Environments/Mist Forest/layers/::1739597121
+mist-forest-background-back-trees.png::CompressedTexture2D::58613638565655291::1739597120::1739597121::1::::<><>::
+mist-forest-background-back.png::CompressedTexture2D::1911521503678295007::1739597120::1739597121::1::::<><>::
+mist-forest-background-rocks.png::CompressedTexture2D::3828126737652565957::1739597120::1739597121::1::::<><>::
+mist-forest-background-tiles.png::CompressedTexture2D::8191128536124773624::1739597120::1739597121::1::::<><>::
+mist-forest-background-tree.png::CompressedTexture2D::5658581258197467436::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Mist Forest/Previews/::1739597121
+mist-forest-background-preview.png::CompressedTexture2D::9051023730325594223::1739597120::1739597121::1::::<><>::
+mist-forest-background-previewx2.png::CompressedTexture2D::6326925787707889734::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Modular-tileset/::1739597121
+Preview.png::CompressedTexture2D::302945041558713269::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Modular-tileset/layers/::1739597121
+modular-tileset-sky.png::CompressedTexture2D::931968625365498478::1739597120::1739597121::1::::<><>::
+modular-tileset.png::CompressedTexture2D::1638303387683197590::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Modular-tileset/PSD/::1739597120
+::res://Assets/Environments/Mountain/::1739597121
+Preview.png::CompressedTexture2D::3506007199640674689::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Mountain/Environment/::1739597121
+back.png::CompressedTexture2D::7662608384432332506::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::9212700736308801570::1739597120::1739597121::1::::<><>::
+props.png::CompressedTexture2D::6981074415084853166::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::1181805778597873168::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Mushroom Forest/::1739597121
+preview.png::CompressedTexture2D::4862235303413052085::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Mushroom Forest/Aseprite/::1739597120
+::res://Assets/Environments/Mushroom Forest/Layers/::1739597121
+back.png::CompressedTexture2D::2375834315838818356::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::6122786580132380832::1739597120::1739597121::1::::<><>::
+props-sheet.png::CompressedTexture2D::5856988430342779411::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::7377378892501762930::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Rocky Tileset/::1739597121
+Preview.png::CompressedTexture2D::6645352753597677509::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Rocky Tileset/PNG/::1739597120
+::res://Assets/Environments/Rocky Tileset/PNG/layers/::1739597121
+rocky-tileset-2.png::CompressedTexture2D::5912672281151212461::1739597120::1739597121::1::::<><>::
+rocky-tileset-background.png::CompressedTexture2D::503152157979615142::1739597120::1739597121::1::::<><>::
+rocky-tileset.png::CompressedTexture2D::5497090779129078644::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Rocky Tileset/PSD/::1739597120
+::res://Assets/Environments/Shadow Forest/::1739597120
+::res://Assets/Environments/Shadow Forest/aseprite/::1739597120
+::res://Assets/Environments/Shadow Forest/Layers/::1739597121
+background.png::CompressedTexture2D::2330942478311518084::1739597120::1739597121::1::::<><>::
+front.png::CompressedTexture2D::1220701685769962763::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::1154028782799918588::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::2607582560481072360::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Shadow Forest/Layers/front props/::1739597121
+branch1.png::CompressedTexture2D::4478439220278703177::1739597120::1739597121::1::::<><>::
+branch2.png::CompressedTexture2D::2651792509228846445::1739597120::1739597121::1::::<><>::
+leaves.png::CompressedTexture2D::5967578176961733604::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Shadow Forest/Previews/::1739597121
+ShadowForest.png::CompressedTexture2D::1925003136700017954::1739597120::1739597121::1::::<><>::
+ShadowForesx3t.png::CompressedTexture2D::632989889422035793::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Ships Graveyard/::1739597121
+Preview.png::CompressedTexture2D::6425401999763301711::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Ships Graveyard/PNG/::1739597120
+::res://Assets/Environments/Ships Graveyard/PNG/layers/::1739597121
+back-sand.png::CompressedTexture2D::5964477837894060568::1739597120::1739597121::1::::<><>::
+boat-far.png::CompressedTexture2D::4372754661353373083::1739597120::1739597121::1::::<><>::
+boat-front.png::CompressedTexture2D::2266671250393023816::1739597120::1739597121::1::::<><>::
+boat-middle.png::CompressedTexture2D::3538146474348964783::1739597120::1739597121::1::::<><>::
+front.png::CompressedTexture2D::8705245912419208038::1739597120::1739597121::1::::<><>::
+middle-sand.png::CompressedTexture2D::5176419304876331955::1739597120::1739597121::1::::<><>::
+water.png::CompressedTexture2D::4753178620491456637::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Ships Graveyard/PNG/mockup/::1739597121
+back.png::CompressedTexture2D::243096022393506591::1739597120::1739597121::1::::<><>::
+background.png::CompressedTexture2D::348883366962090641::1739597120::1739597121::1::::<><>::
+front.png::CompressedTexture2D::2891943873567072780::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::877127220531326644::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Ships Graveyard/PSD/::1739597120
+::res://Assets/Environments/Sunny Rocky/::1739597121
+Preview.png::CompressedTexture2D::1782315646850647442::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Sunny Rocky/PNG/::1739597121
+foreground.png::CompressedTexture2D::7286889454899979812::1739597120::1739597121::1::::<><>::
+sunny-mountains-far-back.png::CompressedTexture2D::696956033316062025::1739597120::1739597121::1::::<><>::
+sunny-mountains-hills.png::CompressedTexture2D::988895211055926414::1739597120::1739597121::1::::<><>::
+sunny-mountains-sky.png::CompressedTexture2D::6595714919227407543::1739597120::1739597121::1::::<><>::
+sunny-mountains-trees.png::CompressedTexture2D::7461359709339149447::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Sunny Rocky/PSD/::1739597120
+::res://Assets/Environments/SunnyLand/::1739597121
+Preview.png::CompressedTexture2D::730233539035120784::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/SunnyLand/Layers/::1739597121
+back.png::CompressedTexture2D::8793937103517468476::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::6070939409162133123::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::2057051610809232515::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/SunnyLand/Production/::1739597120
+::res://Assets/Environments/SunnyLand/Props/::1739597121
+big-crate.png::CompressedTexture2D::7830509989447897251::1739597120::1739597121::1::::<><>::
+big-house.png::CompressedTexture2D::69502488760241552::1739597120::1739597121::1::::<><>::
+block-big.png::CompressedTexture2D::3468971410266842269::1739597120::1739597121::1::::<><>::
+block.png::CompressedTexture2D::1436005229283208147::1739597120::1739597121::1::::<><>::
+bush.png::CompressedTexture2D::8751100636700534988::1739597120::1739597121::1::::<><>::
+crank-down.png::CompressedTexture2D::1655493485353547244::1739597120::1739597121::1::::<><>::
+crank-up.png::CompressedTexture2D::9156885460093194612::1739597120::1739597121::1::::<><>::
+crate.png::CompressedTexture2D::7291754754369079480::1739597120::1739597121::1::::<><>::
+door-opened.png::CompressedTexture2D::5974086665075898378::1739597120::1739597121::1::::<><>::
+door.png::CompressedTexture2D::83913383381488740::1739597120::1739597121::1::::<><>::
+face-block.png::CompressedTexture2D::8645521756677460198::1739597120::1739597121::1::::<><>::
+house.png::CompressedTexture2D::4961152812540794324::1739597120::1739597121::1::::<><>::
+palm.png::CompressedTexture2D::5841493378090280820::1739597120::1739597121::1::::<><>::
+pine.png::CompressedTexture2D::6443140003910398275::1739597120::1739597121::1::::<><>::
+plant-house.png::CompressedTexture2D::3984324648388004650::1739597120::1739597121::1::::<><>::
+platform-long.png::CompressedTexture2D::6524316444725930798::1739597120::1739597121::1::::<><>::
+props.png::CompressedTexture2D::6238301291484099125::1739597120::1739597121::1::::<><>::
+rock-1.png::CompressedTexture2D::4475099380450700821::1739597120::1739597121::1::::<><>::
+rock-2.png::CompressedTexture2D::7451132719336661394::1739597120::1739597121::1::::<><>::
+rock.png::CompressedTexture2D::7543054146437318761::1739597120::1739597121::1::::<><>::
+shrooms.png::CompressedTexture2D::4445021052371574856::1739597120::1739597121::1::::<><>::
+sign.png::CompressedTexture2D::3576191332910229268::1739597120::1739597121::1::::<><>::
+skulls.png::CompressedTexture2D::9138950616152550260::1739597120::1739597121::1::::<><>::
+small-platform.png::CompressedTexture2D::1303948296703149848::1739597120::1739597121::1::::<><>::
+spike-skull.png::CompressedTexture2D::3950898765303531519::1739597120::1739597121::1::::<><>::
+spikes-top.png::CompressedTexture2D::7167428079975707056::1739597120::1739597121::1::::<><>::
+spikes.png::CompressedTexture2D::3232329370170167301::1739597120::1739597121::1::::<><>::
+straw-house.png::CompressedTexture2D::7773662092959545835::1739597120::1739597121::1::::<><>::
+tree-house.png::CompressedTexture2D::3100910424527846589::1739597120::1739597121::1::::<><>::
+tree.png::CompressedTexture2D::426501901561359828::1739597120::1739597121::1::::<><>::
+wooden-house.png::CompressedTexture2D::4174039227352450498::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Tall Forest/::1739597120
+::res://Assets/Environments/Tall Forest/Tall Forest Expansion pack/::1739597120
+::res://Assets/Environments/Tall Forest/Tall Forest Expansion pack/Aseprite/::1739597120
+::res://Assets/Environments/Tall Forest/Tall Forest Expansion pack/Layers/::1739597121
+tileset.png::CompressedTexture2D::490944360376412708::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Tall Forest/Tall Forest Expansion pack/Previews/::1739597121
+tileset-preview.png::CompressedTexture2D::7761306741062796696::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Tall Forest/Tall Forest Pack/::1739597120
+::res://Assets/Environments/Tall Forest/Tall Forest Pack/Aseprite/::1739597120
+::res://Assets/Environments/Tall Forest/Tall Forest Pack/Layers/::1739597121
+back.png::CompressedTexture2D::2837033563901981648::1739597120::1739597121::1::::<><>::
+far.png::CompressedTexture2D::3618191663917874834::1739597120::1739597121::1::::<><>::
+middle.png::CompressedTexture2D::1350795230825254391::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::1601622735045218766::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Tall Forest/Tall Forest Pack/Layers/Props/::1739597121
+Props-sheet.png::CompressedTexture2D::921131378162112742::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Tall Forest/Tall Forest Pack/Layers/Props/Sprites/::1739597121
+moss-1.png::CompressedTexture2D::5808686544017288046::1739597120::1739597121::1::::<><>::
+moss-2.png::CompressedTexture2D::5254298139523686871::1739597120::1739597121::1::::<><>::
+Plant.png::CompressedTexture2D::7381974310186815116::1739597120::1739597121::1::::<><>::
+Rock.png::CompressedTexture2D::1260238066235538208::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Tall Forest/Tall Forest Pack/Previews/::1739597121
+forest.png::CompressedTexture2D::7702404473601051935::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Treasure Hoard/::1739597121
+Preview.png::CompressedTexture2D::1457830004889478073::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Treasure Hoard/PNG/::1739597121
+back-gold.png::CompressedTexture2D::5234252901015664389::1739597120::1739597121::1::::<><>::
+background.png::CompressedTexture2D::6021585596073128868::1739597120::1739597121::1::::<><>::
+gold.png::CompressedTexture2D::5767035935115977238::1739597120::1739597121::1::::<><>::
+ground.png::CompressedTexture2D::3410052955363174503::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Treasure Hoard/PSD/::1739597120
+::res://Assets/Environments/Winter/::1739597121
+Preview.png::CompressedTexture2D::7877572956322831716::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Winter/Layers/::1739597121
+mid-layer-a.png::CompressedTexture2D::1490225306485483479::1739597120::1739597121::1::::<><>::
+mid-layer-b.png::CompressedTexture2D::2952947234974010146::1739597120::1739597121::1::::<><>::
+mountains.png::CompressedTexture2D::6352532673834317502::1739597120::1739597121::1::::<><>::
+sky.png::CompressedTexture2D::4999813907775655607::1739597120::1739597121::1::::<><>::
+tileset.png::CompressedTexture2D::7658612750885825530::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Winter/Production/::1739597120
+::res://Assets/Environments/Winter/Props/::1739597121
+prop-sheet.png::CompressedTexture2D::5218910271861188946::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Winter/Props/Sprites/::1739597121
+branche-left.png::CompressedTexture2D::4182384098848933175::1739597120::1739597121::1::::<><>::
+branche-right.png::CompressedTexture2D::2009269757017871569::1739597120::1739597121::1::::<><>::
+fence-snow.png::CompressedTexture2D::6757544262671532381::1739597120::1739597121::1::::<><>::
+fence.png::CompressedTexture2D::8818088963934174704::1739597120::1739597121::1::::<><>::
+house.png::CompressedTexture2D::2644254517079986800::1739597120::1739597121::1::::<><>::
+pine-snow.png::CompressedTexture2D::8721356375612569663::1739597120::1739597121::1::::<><>::
+pine.png::CompressedTexture2D::6382748447824140182::1739597120::1739597121::1::::<><>::
+tall-tree.png::CompressedTexture2D::1736794271584444613::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Woods/::1739597121
+Preview.png::CompressedTexture2D::7910250985578247033::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Woods/ENVIRONMENT/::1739597121
+tileset.png::CompressedTexture2D::3647446435607772246::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Woods/ENVIRONMENT/Bacgkrounds/::1739597121
+bg-clouds.png::CompressedTexture2D::8803581792361023102::1739597120::1739597121::1::::<><>::
+bg-mountains.png::CompressedTexture2D::8008948421532464007::1739597120::1739597121::1::::<><>::
+bg-trees.png::CompressedTexture2D::8048129618049002489::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Woods/ENVIRONMENT/Props/::1739597121
+props-sheet.png::CompressedTexture2D::5352624138945888900::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Woods/ENVIRONMENT/Props/Sprites/::1739597121
+branch-01.png::CompressedTexture2D::3471297845206741994::1739597120::1739597121::1::::<><>::
+branch-02.png::CompressedTexture2D::4106500879334323322::1739597120::1739597121::1::::<><>::
+branch-03.png::CompressedTexture2D::643930651352889492::1739597120::1739597121::1::::<><>::
+branch-04.png::CompressedTexture2D::944387375677721602::1739597120::1739597121::1::::<><>::
+branch-05.png::CompressedTexture2D::3069797670062970355::1739597120::1739597121::1::::<><>::
+leaves.png::CompressedTexture2D::7177250532580636025::1739597120::1739597121::1::::<><>::
+::res://Assets/Environments/Woods/Production/::1739597120
+::res://Assets/Props Items and VFX/::1739597120
+::res://Assets/Props Items and VFX/acorn/::1739597121
+spritesheet.png::CompressedTexture2D::805764604941705235::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/acorn/Sprites/::1739597121
+acorn-1.png::CompressedTexture2D::7175627206419498281::1739597120::1739597121::1::::<><>::
+acorn-2.png::CompressedTexture2D::2200613702541784288::1739597120::1739597121::1::::<><>::
+acorn-3.png::CompressedTexture2D::3249140827880338865::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/enemy-death/::1739597121
+spritesheet.png::CompressedTexture2D::8992362882983618381::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/enemy-death/Sprites/::1739597121
+enemy-death-1.png::CompressedTexture2D::4271782619014012275::1739597120::1739597121::1::::<><>::
+enemy-death-2.png::CompressedTexture2D::5251149425073584185::1739597120::1739597121::1::::<><>::
+enemy-death-3.png::CompressedTexture2D::3081043490463645984::1739597120::1739597121::1::::<><>::
+enemy-death-4.png::CompressedTexture2D::8641299251093818191::1739597120::1739597121::1::::<><>::
+enemy-death-5.png::CompressedTexture2D::6409248662953374608::1739597120::1739597121::1::::<><>::
+enemy-death-6.png::CompressedTexture2D::85782393461304114::1739597120::1739597121::1::::<><>::
+enemy-death-7.png::CompressedTexture2D::4265823884044212564::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/enemy-death 2/::1739597121
+spritesheet.png::CompressedTexture2D::2401034613427557659::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/enemy-death 2/Sprites/::1739597121
+enemy-death-1.png::CompressedTexture2D::8335477164608592403::1739597120::1739597121::1::::<><>::
+enemy-death-2.png::CompressedTexture2D::2537667453155950131::1739597120::1739597121::1::::<><>::
+enemy-death-3.png::CompressedTexture2D::3328286231709874661::1739597120::1739597121::1::::<><>::
+enemy-death-4.png::CompressedTexture2D::7858157747525362966::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/fireball/::1739597121
+spritesheet.png::CompressedTexture2D::689267861631774707::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/fireball/Sprites/::1739597121
+fireball-1.png::CompressedTexture2D::4484982399091215483::1739597120::1739597121::1::::<><>::
+fireball-2.png::CompressedTexture2D::1546201756536718774::1739597120::1739597121::1::::<><>::
+fireball-3.png::CompressedTexture2D::5862357368232388767::1739597120::1739597121::1::::<><>::
+fireball-4.png::CompressedTexture2D::1558315177789978918::1739597120::1739597121::1::::<><>::
+fireball-5.png::CompressedTexture2D::2219605610224990711::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/fireball-hit/::1739597121
+spritesheet.png::CompressedTexture2D::6284289219250672599::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/fireball-hit/Sprites/::1739597121
+fireball-hit-1.png::CompressedTexture2D::5589265004737629557::1739597120::1739597121::1::::<><>::
+fireball-hit-2.png::CompressedTexture2D::24179905988776072::1739597120::1739597121::1::::<><>::
+fireball-hit-3.png::CompressedTexture2D::7043739853121566655::1739597120::1739597121::1::::<><>::
+fireball-hit-4.png::CompressedTexture2D::5408252747336463669::1739597120::1739597121::1::::<><>::
+fireball-hit-5.png::CompressedTexture2D::6591382895589409272::1739597120::1739597121::1::::<><>::
+fireball-hit-6.png::CompressedTexture2D::7715924774499775162::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/::1739597120
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/Previews/::1739597120
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/PSD/::1739597120
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/::1739597120
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/electro-shock/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::3097918039302115355::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::4082450402343657601::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::4609310037747444264::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::2280492250554389633::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::4263455535796010805::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::8715003068639559279::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::4240097841375275717::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::8098956738679351427::1739597120::1739597121::1::::<><>::
+_0008_Layer-9.png::CompressedTexture2D::3879354044728734459::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/enemy-death/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2380534154099363014::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::5208442929122372540::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::3710460941760204425::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::4412784435461405020::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::4766348916160850211::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::6632180897941737701::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::3779019652549976799::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::6952169035518496411::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/energy-field/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::8070865596416440968::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::1989290960619076649::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::1903078926497745745::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::2279121502025124137::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::4629818395991656150::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::5257848658549219825::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::5376617667646945748::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::3123319710538167547::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/energy-smack/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::5999720720821999040::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::2407105098595407944::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::594825684933093854::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::442330510547345378::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::6233503697144378527::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::7311475176574133946::1739597120::1739597121::1::::<><>::
+_0006_Layer-7.png::CompressedTexture2D::7324301273299744869::1739597120::1739597121::1::::<><>::
+_0007_Layer-8.png::CompressedTexture2D::941809722448246254::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/fire-ball/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2044388981619402732::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::2024318174967812026::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::2710543491630905140::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/slash-circular/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2917769043906909252::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7932530590587921376::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::3677233334146959930::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::3790224215442957903::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::3870238447443527289::1739597120::1739597121::1::::<><>::
+_0005_Layer-6.png::CompressedTexture2D::6764764989205068052::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/slash-horizontal/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::9058175742605524726::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::7497190539242496895::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::554235008600605123::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::3148287081513636478::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::7584678234868243537::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/sprites/slash-upward/::1739597121
+_0000_Layer-1.png::CompressedTexture2D::2049039699490445836::1739597120::1739597121::1::::<><>::
+_0001_Layer-2.png::CompressedTexture2D::2590555771192461519::1739597120::1739597121::1::::<><>::
+_0002_Layer-3.png::CompressedTexture2D::6053731472492886235::1739597120::1739597121::1::::<><>::
+_0003_Layer-4.png::CompressedTexture2D::2500397062832294468::1739597120::1739597121::1::::<><>::
+_0004_Layer-5.png::CompressedTexture2D::630786809358531693::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Grotto-escape-2-FX/spritesheets/::1739597121
+electro-shock.png::CompressedTexture2D::8788954865906243151::1739597120::1739597121::1::::<><>::
+enemy-death.png::CompressedTexture2D::8702015193302454380::1739597120::1739597121::1::::<><>::
+energy-shield.png::CompressedTexture2D::8687315554601325041::1739597120::1739597121::1::::<><>::
+energy-smack.png::CompressedTexture2D::4682402087979761014::1739597120::1739597121::1::::<><>::
+fire-ball.png::CompressedTexture2D::155037077307243647::1739597120::1739597121::1::::<><>::
+slash-circular.png::CompressedTexture2D::3610195543689639464::1739597120::1739597121::1::::<><>::
+slash-horizontal.png::CompressedTexture2D::8973307995876255951::1739597120::1739597121::1::::<><>::
+slash-upward.png::CompressedTexture2D::1311843677281891334::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Sunnyland FX/::1739597120
+::res://Assets/Props Items and VFX/Sunnyland FX/Previews/::1739597120
+::res://Assets/Props Items and VFX/Sunnyland FX/Sprites/::1739597120
+::res://Assets/Props Items and VFX/Sunnyland FX/Sprites/enemy-death/::1739597121
+enemy-death-1.png::CompressedTexture2D::4763368042468224085::1739597120::1739597121::1::::<><>::
+enemy-death-2.png::CompressedTexture2D::1790692096684053551::1739597120::1739597121::1::::<><>::
+enemy-death-3.png::CompressedTexture2D::2866237117451907968::1739597120::1739597121::1::::<><>::
+enemy-death-4.png::CompressedTexture2D::4547680988026105826::1739597120::1739597121::1::::<><>::
+enemy-death-5.png::CompressedTexture2D::8853305727724397901::1739597120::1739597121::1::::<><>::
+enemy-death-6.png::CompressedTexture2D::558190959845062152::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Sunnyland FX/Sprites/item-feedback/::1739597121
+item-feedback-1.png::CompressedTexture2D::2741688911028882348::1739597120::1739597121::1::::<><>::
+item-feedback-2.png::CompressedTexture2D::4955923641302015577::1739597120::1739597121::1::::<><>::
+item-feedback-3.png::CompressedTexture2D::7747396641173475048::1739597120::1739597121::1::::<><>::
+item-feedback-4.png::CompressedTexture2D::4426222087790236963::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Sunnyland FX/Spritesheets/::1739597121
+enemy-deadth.png::CompressedTexture2D::971867202176016602::1739597120::1739597121::1::::<><>::
+item-feedback.png::CompressedTexture2D::2993278015985842417::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Sunnyland items/::1739597120
+::res://Assets/Props Items and VFX/Sunnyland items/Previews/::1739597120
+::res://Assets/Props Items and VFX/Sunnyland items/Sprites/::1739597120
+::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/::1739597121
+cherry-1.png::CompressedTexture2D::968051625999452801::1739597120::1739597121::1::::<><>::
+cherry-2.png::CompressedTexture2D::2068791378422462638::1739597120::1739597121::1::::<><>::
+cherry-3.png::CompressedTexture2D::7179664185051574303::1739597120::1739597121::1::::<><>::
+cherry-4.png::CompressedTexture2D::7461323117064453198::1739597120::1739597121::1::::<><>::
+cherry-5.png::CompressedTexture2D::3600371171059363415::1739597120::1739597121::1::::<><>::
+cherry-6.png::CompressedTexture2D::839158139868286909::1739597120::1739597121::1::::<><>::
+cherry-7.png::CompressedTexture2D::8974378329322649392::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Sunnyland items/Sprites/gem/::1739597121
+gem-1.png::CompressedTexture2D::276979177234070176::1739597120::1739597121::1::::<><>::
+gem-2.png::CompressedTexture2D::98811895814335491::1739597120::1739597121::1::::<><>::
+gem-3.png::CompressedTexture2D::445394806124453397::1739597120::1739597121::1::::<><>::
+gem-4.png::CompressedTexture2D::8434333133012613741::1739597120::1739597121::1::::<><>::
+gem-5.png::CompressedTexture2D::6327189542123738176::1739597120::1739597121::1::::<><>::
+::res://Assets/Props Items and VFX/Sunnyland items/Spritesheets/::1739597121
+cherry.png::CompressedTexture2D::6330027941928983242::1739597120::1739597121::1::::<><>::
+gem.png::CompressedTexture2D::2939822181391117658::1739597120::1739597121::1::::<><>::
+::res://Collectables/::1754408353
+Cherry.tscn::PackedScene::8724735052019403689::1754408353::0::1::::<><>::uid://n16w0glecnxp::::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/cherry-1.png<>uid://4qexrwqksbhm::::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/cherry-2.png<>uid://daj5axkugxj0r::::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/cherry-3.png<>uid://dekk5wjqc1gag::::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/cherry-4.png<>uid://brkbt7081sp5p::::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/cherry-5.png<>uid://l7q2uvk3qwt6::::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/cherry-6.png<>uid://d04ix2dkcystc::::res://Assets/Props Items and VFX/Sunnyland items/Sprites/cherry/cherry-7.png
+::res://Global/::1739800379
+Game.gd::GDScript::-1::1739800379::0::1::::<>Node<>::
+Utilities.gd::GDScript::-1::1739784738::0::1::::<>Node<>::
+::res://Player/::1754408353
+player.gd::GDScript::-1::1740018213::0::1::::<>CharacterBody2D<>::
+Player.tscn::PackedScene::1785716477519999016::1754408353::0::1::::<><>::res://Player/player.gd<>uid://c4lp502sfomxn::::res://Assets/Characters/Players/Foxy/Spritesheet.png<>uid://bql53fvpqi6w6::::res://Sound/sfxjump.ogg<>uid://dnudd7hy8hart::::res://Sound/03_Step_grass_03.wav
+::res://Sound/::1740016759
+001_Hover_01.wav::AudioStreamWAV::2074576711860972624::1740016059::1740016059::1::::<><>::
+03_Step_grass_03.wav::AudioStreamWAV::8113193774510594269::1740016109::1740016109::1::::<><>::
+30_Jump_03.wav::AudioStreamWAV::6032139574800294709::1740016115::1740016115::1::::<><>::
+56_Attack_03.wav::AudioStreamWAV::6197792920668867409::1740016127::1740016127::1::::<><>::
+61_Hit_03.wav::AudioStreamWAV::3330392038387923622::1740016122::1740016759::1::::<><>::
+69_Enemy_death_01.wav::AudioStreamWAV::6175645195401427459::1740016018::1740016018::1::::<><>::
+070_Equip_10.wav::AudioStreamWAV::619001786672885066::1740016077::1740016077::1::::<><>::
+sfxgame.ogg::AudioStreamOggVorbis::2295937745565634547::1739984259::1739987463::1::::<><>::
+sfxjump.ogg::AudioStreamOggVorbis::3534022144969514983::1739963505::1739987473::1::::<><>::
+::res://Theme/::1754408353
+bg.tres::StyleBoxFlat::7638284055284613170::1739853453::0::1::::<><>::
+hover.tres::StyleBoxFlat::5078581650226947857::1754408353::0::1::::<><>::

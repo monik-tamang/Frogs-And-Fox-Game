@@ -1,0 +1,71 @@
+[gd_scene load_steps=5 format=3 uid="uid://pwlanwe18wwk"]
+
+[ext_resource type="Texture2D" uid="uid://bgojr7ymst2i3" path="res://Assets/Environments/Tall Forest/Tall Forest Pack/Layers/back.png" id="1_1tpa1"]
+[ext_resource type="Script" path="res://background.gd" id="1_j0g2l"]
+[ext_resource type="Script" path="res://bg.gd" id="2_5ilk3"]
+[ext_resource type="Texture2D" uid="uid://brsxc8255hf8e" path="res://Assets/Environments/Tall Forest/Tall Forest Pack/Layers/far.png" id="2_51pv4"]
+
+[node name="BG" type="ParallaxBackground"]
+script = ExtResource("1_j0g2l")
+
+[node name="ParallaxLayer" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(2335, 0)
+script = ExtResource("2_5ilk3")
+
+[node name="Back" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(212, 323.5)
+scale = Vector2(2.94444, 2.70417)
+texture = ExtResource("1_1tpa1")
+
+[node name="Back2" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(533, 325)
+scale = Vector2(2.73958, 2.77083)
+texture = ExtResource("1_1tpa1")
+
+[node name="Back3" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(920, 325)
+scale = Vector2(2.73958, 2.77083)
+texture = ExtResource("1_1tpa1")
+
+[node name="Back4" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(1304, 320)
+scale = Vector2(2.73958, 2.77083)
+texture = ExtResource("1_1tpa1")
+
+[node name="Back5" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(1680, 328)
+scale = Vector2(2.73958, 2.77083)
+texture = ExtResource("1_1tpa1")
+
+[node name="Back6" type="Sprite2D" parent="ParallaxLayer"]
+position = Vector2(2101.38, 320)
+scale = Vector2(3.25868, 2.77083)
+texture = ExtResource("1_1tpa1")
+
+[node name="ParallaxLayer2" type="ParallaxLayer" parent="."]
+motion_mirroring = Vector2(2336, 0)
+
+[node name="Far" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(200, 324)
+scale = Vector2(2.27273, 2.96667)
+texture = ExtResource("2_51pv4")
+
+[node name="Far3" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(626, 327)
+scale = Vector2(2.58807, 3.06458)
+texture = ExtResource("2_51pv4")
+
+[node name="Far4" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(1080, 328)
+scale = Vector2(2.57386, 3.01667)
+texture = ExtResource("2_51pv4")
+
+[node name="Far5" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(2047, 340)
+scale = Vector2(3.30824, 3.11979)
+texture = ExtResource("2_51pv4")
+
+[node name="Far6" type="Sprite2D" parent="ParallaxLayer2"]
+position = Vector2(1531, 332)
+scale = Vector2(2.58807, 3.06458)
+texture = ExtResource("2_51pv4")

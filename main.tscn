@@ -1,0 +1,117 @@
+[gd_scene load_steps=8 format=3 uid="uid://by4743v55dxjr"]
+
+[ext_resource type="Script" path="res://main.gd" id="1_xj6yr"]
+[ext_resource type="Script" path="res://easy.gd" id="2_7inkt"]
+[ext_resource type="PackedScene" uid="uid://pwlanwe18wwk" path="res://background.tscn" id="2_qmbrj"]
+[ext_resource type="StyleBox" uid="uid://cemdq6pduei4x" path="res://Theme/hover.tres" id="3_t3dhj"]
+[ext_resource type="StyleBox" uid="uid://dg3bomk6oodo1" path="res://Theme/bg.tres" id="4_gt54o"]
+
+[sub_resource type="GDScript" id="GDScript_vfobg"]
+script/source = "extends Button
+
+
+func _on_ready() -> void:
+	visible = false
+	
+	
+func _on_level_pressed() -> void:
+	visible = true
+
+
+func _on_pressed() -> void:
+	Game.Level = 1
+	
+"
+
+[sub_resource type="GDScript" id="GDScript_fyw3c"]
+script/source = "extends Button
+
+func _on_ready() -> void:
+	visible = false
+	
+	
+func _on_level_pressed() -> void:
+	visible = true
+
+
+func _on_pressed() -> void:
+	Game.Level = 2
+	
+"
+
+[node name="Main" type="Node2D"]
+script = ExtResource("1_xj6yr")
+
+[node name="BG" parent="." instance=ExtResource("2_qmbrj")]
+
+[node name="Play" type="Button" parent="."]
+offset_left = 14.0
+offset_top = 31.0
+offset_right = 183.0
+offset_bottom = 98.0
+theme_override_styles/hover = ExtResource("3_t3dhj")
+theme_override_styles/normal = ExtResource("4_gt54o")
+text = "Play"
+
+[node name="Level" type="Button" parent="."]
+offset_left = 15.0
+offset_top = 110.0
+offset_right = 184.0
+offset_bottom = 177.0
+theme_override_styles/hover = ExtResource("3_t3dhj")
+theme_override_styles/normal = ExtResource("4_gt54o")
+text = "Level"
+
+[node name="Easy" type="Button" parent="Level"]
+layout_mode = 0
+offset_left = 201.0
+offset_right = 370.0
+offset_bottom = 67.0
+tooltip_text = "Frog Speed and Jump are reduced."
+theme_override_styles/hover = ExtResource("3_t3dhj")
+theme_override_styles/normal = ExtResource("4_gt54o")
+text = "Easy"
+script = ExtResource("2_7inkt")
+
+[node name="Medium" type="Button" parent="Level"]
+layout_mode = 0
+offset_left = 401.0
+offset_right = 570.0
+offset_bottom = 67.0
+tooltip_text = "Forg Speed and Jump are slightly increased."
+theme_override_styles/hover = ExtResource("3_t3dhj")
+theme_override_styles/normal = ExtResource("4_gt54o")
+text = "Medium"
+script = SubResource("GDScript_vfobg")
+
+[node name="God Mode" type="Button" parent="Level"]
+layout_mode = 0
+offset_left = 601.0
+offset_right = 770.0
+offset_bottom = 67.0
+tooltip_text = "You are on your own here."
+theme_override_styles/hover = ExtResource("3_t3dhj")
+theme_override_styles/normal = ExtResource("4_gt54o")
+text = "God Mode"
+script = SubResource("GDScript_fyw3c")
+
+[node name="Quit" type="Button" parent="."]
+offset_left = 15.0
+offset_top = 191.0
+offset_right = 185.0
+offset_bottom = 251.0
+theme_override_styles/hover = ExtResource("3_t3dhj")
+theme_override_styles/normal = ExtResource("4_gt54o")
+text = "Quit"
+
+[connection signal="pressed" from="Play" to="." method="_on_play_pressed"]
+[connection signal="pressed" from="Level" to="Level/Easy" method="_on_level_pressed"]
+[connection signal="pressed" from="Level" to="Level/Medium" method="_on_level_pressed"]
+[connection signal="pressed" from="Level" to="Level/God Mode" method="_on_level_pressed"]
+[connection signal="pressed" from="Level/Easy" to="Level/Easy" method="_on_pressed"]
+[connection signal="ready" from="Level/Easy" to="Level/Easy" method="_on_ready"]
+[connection signal="pressed" from="Level/Medium" to="Level/Medium" method="_on_pressed"]
+[connection signal="ready" from="Level/Medium" to="Level/Medium" method="_on_ready"]
+[connection signal="pressed" from="Level/God Mode" to="Level/God Mode" method="_on_pressed"]
+[connection signal="ready" from="Level/God Mode" to="Level/God Mode" method="_on_ready"]
+[connection signal="pressed" from="Quit" to="." method="_on_quit_pressed"]

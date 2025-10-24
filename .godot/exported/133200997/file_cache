@@ -1,0 +1,10 @@
+res://Collectables/Cherry.tscn::38c11ca62adfb24b1aa1af09ede8f02b::1740308744::res://.godot/exported/133200997/export-482b45534c6c04005fcebbdbb0ddefde-Cherry.scn
+res://Player/Player.tscn::65ac34a374d31accaf9a4fd309b28a40::1740308744::res://.godot/exported/133200997/export-48b487cb3fbab0e0d627d8f8de2ba1d9-Player.scn
+res://Theme/bg.tres::cf9edfe64399026c5e44bb05f14d0c67::1739853453::res://.godot/exported/133200997/export-594c063204865ebfb7d0f439b5dcc7c0-bg.res
+res://Theme/hover.tres::6a2143e42b3d66403041ddec0bd064b7::1740308744::res://.godot/exported/133200997/export-7b1c3578cdea053f821f7d780ec4b411-hover.res
+res://background.tscn::9a6a3b3b2d6c88a6e4464d1fa315b151::1740308744::res://.godot/exported/133200997/export-28e4a4dab6f8f98a6419d5be2f1d6925-background.scn
+res://frog.tscn::f4c2fd9fe63976a110104d57c555da50::1740308744::res://.godot/exported/133200997/export-fcda5e9fbbd5a4c23fd00cabb2450d76-frog.scn
+res://game_over.tscn::c6bb7d22505f00e1446dc67204696c5e::1740308744::res://.godot/exported/133200997/export-d8e4acb474e0f28479495aaad84d873f-game_over.scn
+res://Instruction.tscn::dec1cc32046bb22487170363a830a197::1740308744::res://.godot/exported/133200997/export-8cfe837a0a855a519eb01752dc1c44a0-Instruction.scn
+res://main.tscn::7712e3513761efa009088575b56e7182::1740308744::res://.godot/exported/133200997/export-3070c538c03ee49b7677ff960a3f5195-main.scn
+res://world.tscn::245c84b39e1d9d7fc1dd2be74eef11e7::1740308744::res://.godot/exported/133200997/export-76e0adcbc83681695885bae615f516ae-world.scn
